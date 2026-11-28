@@ -3,6 +3,10 @@
     "steam_id": "76561198264800151",
     "aliases": []
   },
+  "(..)Mercy": {
+    "steam_id": "76561198056901817",
+    "aliases": []
+  },
   "/<": {
     "steam_id": "76561198079775050",
     "aliases": []
@@ -787,12 +791,20 @@
     "steam_id": "76561198285710168",
     "aliases": []
   },
+  "Der fürchterliche Chancentod": {
+    "steam_id": "76561197990438278",
+    "aliases": []
+  },
   "DerpyReddy": {
     "steam_id": "76561199820765073",
     "aliases": []
   },
   "Despacito": {
     "steam_id": "76561198024214204",
+    "aliases": []
+  },
+  "dhoffman2032": {
+    "steam_id": "76561199383797125",
     "aliases": []
   },
   "Diabler": {
@@ -1221,7 +1233,9 @@
     "steam_id": "76561198364662649",
     "aliases": [
       "[TTR]Heart-TGV",
-      "[T7]Heart-TGV"
+      "[T7]Heart-TGV",
+      "[T7]Heart",
+      "Heart"
     ]
   },
   "Hefan666": {
@@ -1278,6 +1292,10 @@
   },
   "huhconduct": {
     "steam_id": "76561198272722888",
+    "aliases": []
+  },
+  "Hunter": {
+    "steam_id": "76561199194961353",
     "aliases": []
   },
   "Hydro": {
@@ -1446,6 +1464,10 @@
   },
   "Jaydark": {
     "steam_id": "76561198841035992",
+    "aliases": []
+  },
+  "JayTheGamer": {
+    "steam_id": "76561199013878222",
     "aliases": []
   },
   "Jazz Daddy": {
@@ -3192,7 +3214,8 @@
       "[gorp]//////void",
       "[SWDN]//////void",
       "timeless void",
-      "𝒱V𝑜o𝒾i𝒹d𝒱"
+      "𝒱V𝑜o𝒾i𝒹d𝒱",
+      "[CWR]Void"
     ]
   },
   "voidbloom": {

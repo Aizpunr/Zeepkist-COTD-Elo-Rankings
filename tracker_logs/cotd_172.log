@@ -1,0 +1,564 @@
+[Warning:   BepInEx] Skipping [COTDTracker 0.11.1] because a newer version exists (COTDTracker 0.11.1)
+[Info   :   BepInEx] Loading [COTDTracker 0.11.1]
+[Info   :COTDTracker] Plugin COTDTracker is loaded!
+[Info   :COTDTracker] Starting cup with exclude list: 
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player Jake: Time: 45,83735
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 45,97241
+[Info   :COTDTracker] Player [CSC]Tommygaming: Time: 45,97556
+[Info   :COTDTracker] Player justMaki: Time: 46,06978
+[Info   :COTDTracker] Player Renergy: Time: 46,08466
+[Info   :COTDTracker] Player [WASH] Quickracer10: Time: 46,14692
+[Info   :COTDTracker] Player Lexer: Time: 46,27303
+[Info   :COTDTracker] Player MALIYO: Time: 46,32295
+[Info   :COTDTracker] Player RoundNzt: Time: 46,32425
+[Info   :COTDTracker] Player [ZET]Stick: Time: 46,33787
+[Info   :COTDTracker] Player yyrrrb: Time: 46,4272
+[Info   :COTDTracker] Player Minkus: Time: 46,45393
+[Info   :COTDTracker] Player [CTR]GuAlexItar: Time: 46,486
+[Info   :COTDTracker] Player [KBW]microways: Time: 46,51834
+[Info   :COTDTracker] Player [CWR]Void: Time: 46,77184
+[Info   :COTDTracker] Player [MMM]Victor: Time: 46,80295
+[Info   :COTDTracker] Player MackCheesy: Time: 46,81669
+[Info   :COTDTracker] Player Hi Im Yolo: Time: 46,90757
+[Info   :COTDTracker] Player M4DSCOTSM4N: Time: 47,10541
+[Info   :COTDTracker] Player [CSC] DeeDeeNaNaNa: Time: 47,11518
+[Info   :COTDTracker] Player aizpun: Time: 47,15912
+[Info   :COTDTracker] Player ping: Time: 47,18017
+[Info   :COTDTracker] Player BrickEdwards: Time: 47,21619
+[Info   :COTDTracker] Player Noxitu: Time: 47,42797
+[Info   :COTDTracker] Player Six: Time: 47,4591
+[Info   :COTDTracker] Player [CSC]K410K3N: Time: 47,4975
+[Info   :COTDTracker] Player [ZET]Mr Croc: Time: 47,52044
+[Info   :COTDTracker] Player [T7]Heart: Time: 47,60401
+[Info   :COTDTracker] Player gilgool: Time: 47,6127
+[Info   :COTDTracker] Player MAGS3: Time: 47,69678
+[Info   :COTDTracker] Player Tudge Boat: Time: 47,77157
+[Info   :COTDTracker] Player DeiRex: Time: 47,93652
+[Info   :COTDTracker] Player FINSTER83: Time: 48,03125
+[Info   :COTDTracker] Player St Nicholas: Time: 48,04116
+[Info   :COTDTracker] Player Matic_D: Time: 48,06392
+[Info   :COTDTracker] Player [CSC] variableferret: Time: 48,21661
+[Info   :COTDTracker] Player SuperHeavy: Time: 48,22161
+[Info   :COTDTracker] Player [SLOW]Zeus: Time: 48,50199
+[Info   :COTDTracker] Player Hunter: Time: 48,74854
+[Info   :COTDTracker] Player Ruckooe: Time: 48,89994
+[Info   :COTDTracker] Player [RB]Chinpokomon: Time: 48,95626
+[Info   :COTDTracker] Player Fly8oy: Time: 49,07084
+[Info   :COTDTracker] Player [ZET] Wheelie: Time: 49,28674
+[Info   :COTDTracker] Player timesprout: Time: 49,99212
+[Info   :COTDTracker] Player een: Time: 50,65947
+[Info   :COTDTracker] Player Axo: Time: 51,16217
+[Info   :COTDTracker] Player imagineaclevernamehere: Time: 52,55568
+[Info   :COTDTracker] Player [bad]kkincaid97: Time: DNF
+[Info   :COTDTracker] Player kentback: Time: DNF
+[Info   :COTDTracker] Player [TTR]DragonShadow84290: Time: DNF
+[Info   :COTDTracker] Player JayTheGamer: Time: DNF
+[Info   :COTDTracker] Player htamtac: Time: DNF
+[Info   :COTDTracker] Player Cripsy: Time: DNF
+[Info   :COTDTracker] Player That Weird Guy: Time: DNF
+[Info   :COTDTracker] Player dhoffman2032: Time: DNF
+[Info   :COTDTracker] Player jofk2415: Time: DNF
+[Info   :COTDTracker] Player (..)Mercy: Time: DNF
+[Info   :COTDTracker] Player Noweki: Time: DNF
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player Jake: Time: 46,00809
+[Info   :COTDTracker] Player [CSC]Tommygaming: Time: 46,20618
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 46,23201
+[Info   :COTDTracker] Player RoundNzt: Time: 46,24049
+[Info   :COTDTracker] Player [KBW]microways: Time: 46,26453
+[Info   :COTDTracker] Player justMaki: Time: 46,2663
+[Info   :COTDTracker] Player Lexer: Time: 46,29542
+[Info   :COTDTracker] Player [WASH] Quickracer10: Time: 46,32638
+[Info   :COTDTracker] Player MALIYO: Time: 46,53547
+[Info   :COTDTracker] Player Renergy: Time: 46,61373
+[Info   :COTDTracker] Player Minkus: Time: 46,73398
+[Info   :COTDTracker] Player [ZET]Stick: Time: 46,79989
+[Info   :COTDTracker] Player [CTR]GuAlexItar: Time: 46,98669
+[Info   :COTDTracker] Player yyrrrb: Time: 47,18655
+[Info   :COTDTracker] Player Noweki: Time: 47,3827
+[Info   :COTDTracker] Player Hi Im Yolo: Time: 47,46474
+[Info   :COTDTracker] Player MackCheesy: Time: 47,47738
+[Info   :COTDTracker] Player [T7]Heart: Time: 47,49114
+[Info   :COTDTracker] Player ping: Time: 47,49961
+[Info   :COTDTracker] Player [CSC] DeeDeeNaNaNa: Time: 47,5903
+[Info   :COTDTracker] Player [CSC]K410K3N: Time: 47,75193
+[Info   :COTDTracker] Player kentback: Time: 47,77208
+[Info   :COTDTracker] Player Noxitu: Time: 47,80526
+[Info   :COTDTracker] Player [ZET]Mr Croc: Time: 47,90475
+[Info   :COTDTracker] Player [MMM]Victor: Time: 47,91125
+[Info   :COTDTracker] Player SuperHeavy: Time: 47,92872
+[Info   :COTDTracker] Player St Nicholas: Time: 47,96278
+[Info   :COTDTracker] Player gilgool: Time: 48,12804
+[Info   :COTDTracker] Player MAGS3: Time: 48,18021
+[Info   :COTDTracker] Player [CSC] variableferret: Time: 48,18129
+[Info   :COTDTracker] Player Tudge Boat: Time: 48,24199
+[Info   :COTDTracker] Player Matic_D: Time: 48,3126
+[Info   :COTDTracker] Player FINSTER83: Time: 48,35777
+[Info   :COTDTracker] Player DeiRex: Time: 48,36485
+[Info   :COTDTracker] Player aizpun: Time: 48,56445
+[Info   :COTDTracker] Player [SLOW]Zeus: Time: 48,68501
+[Info   :COTDTracker] Player Six: Time: 48,81744
+[Info   :COTDTracker] Player [ZET] Wheelie: Time: 49,08698
+[Info   :COTDTracker] Player Ruckooe: Time: 49,58315
+[Info   :COTDTracker] Player Hunter: Time: 49,78997
+[Info   :COTDTracker] Player JayTheGamer: Time: 50,58034
+[Info   :COTDTracker] Player timesprout: Time: 50,97234
+[Info   :COTDTracker] Player een: Time: 51,96684
+[Info   :COTDTracker] Player Axo: Time: 53,01522
+[Info   :COTDTracker] Player [CWR]Void: Time: DNF
+[Info   :COTDTracker] Player M4DSCOTSM4N: Time: DNF
+[Info   :COTDTracker] Player BrickEdwards: Time: DNF
+[Info   :COTDTracker] Player [RB]Chinpokomon: Time: DNF
+[Info   :COTDTracker] Player Fly8oy: Time: DNF
+[Info   :COTDTracker] Player imagineaclevernamehere: Time: DNF
+[Info   :COTDTracker] Player [bad]kkincaid97: Time: DNF
+[Info   :COTDTracker] Player [TTR]DragonShadow84290: Time: DNF
+[Info   :COTDTracker] Player htamtac: Time: DNF
+[Info   :COTDTracker] Player Cripsy: Time: DNF
+[Info   :COTDTracker] Player That Weird Guy: Time: DNF
+[Info   :COTDTracker] Player dhoffman2032: Time: DNF
+[Info   :COTDTracker] Player jofk2415: Time: DNF
+[Info   :COTDTracker] Player (..)Mercy: Time: DNF
+[Info   :COTDTracker] Eliminating DNF: (..)Mercy
+[Info   :COTDTracker] Eliminating DNF: jofk2415
+[Info   :COTDTracker] Eliminating DNF: dhoffman2032
+[Info   :COTDTracker] Eliminating DNF: That Weird Guy
+[Info   :COTDTracker] Eliminating DNF: Cripsy
+[Info   :COTDTracker] Eliminating DNF: htamtac
+[Info   :COTDTracker] Eliminating DNF: [TTR]DragonShadow84290
+[Info   :COTDTracker] Eliminating DNF: [bad]kkincaid97
+[Info   :COTDTracker] Eliminating DNF: imagineaclevernamehere
+[Info   :COTDTracker] Eliminating DNF: Fly8oy
+[Info   :COTDTracker] Eliminating DNF: [RB]Chinpokomon
+[Info   :COTDTracker] Eliminating DNF: BrickEdwards
+[Info   :COTDTracker] Eliminating DNF: M4DSCOTSM4N
+[Info   :COTDTracker] Eliminating DNF: [CWR]Void
+[Info   :COTDTracker] Eliminated 14 DNF players
+[Info   :COTDTracker] Eliminating 14 players: 
+[Info   :COTDTracker] (..)Mercy
+[Info   :COTDTracker] jofk2415
+[Info   :COTDTracker] dhoffman2032
+[Info   :COTDTracker] That Weird Guy
+[Info   :COTDTracker] Cripsy
+[Info   :COTDTracker] htamtac
+[Info   :COTDTracker] [TTR]DragonShadow84290
+[Info   :COTDTracker] [bad]kkincaid97
+[Info   :COTDTracker] imagineaclevernamehere
+[Info   :COTDTracker] Fly8oy
+[Info   :COTDTracker] [RB]Chinpokomon
+[Info   :COTDTracker] BrickEdwards
+[Info   :COTDTracker] M4DSCOTSM4N
+[Info   :COTDTracker] [CWR]Void
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Checking joined player BrickEdwards with steamID 76561198748988602
+[Info   :COTDTracker] Player BrickEdwards rejoined with new UID 1009
+[Info   :COTDTracker] Checking joined player MackCheesy with steamID 76561198865432343
+[Info   :COTDTracker] Player MackCheesy rejoined with new UID 1014
+[Info   :COTDTracker] Checking joined player  with steamID 76561198256811489
+[Info   :COTDTracker] Checking joined player Joe Beidl with steamID 76561198256811489
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player RoundNzt: Time: 45,87168
+[Info   :COTDTracker] Player Jake: Time: 45,97113
+[Info   :COTDTracker] Player justMaki: Time: 46,04296
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 46,08194
+[Info   :COTDTracker] Player Renergy: Time: 46,11591
+[Info   :COTDTracker] Player MALIYO: Time: 46,13596
+[Info   :COTDTracker] Player Lexer: Time: 46,15907
+[Info   :COTDTracker] Player [CSC]Tommygaming: Time: 46,33574
+[Info   :COTDTracker] Player Minkus: Time: 46,37892
+[Info   :COTDTracker] Player [WASH] Quickracer10: Time: 46,50525
+[Info   :COTDTracker] Player Noweki: Time: 46,54929
+[Info   :COTDTracker] Player [T7]Heart: Time: 46,56928
+[Info   :COTDTracker] Player [KBW]microways: Time: 46,58852
+[Info   :COTDTracker] Player yyrrrb: Time: 46,71199
+[Info   :COTDTracker] Player [ZET]Stick: Time: 46,7127
+[Info   :COTDTracker] Player [MMM]Victor: Time: 47,11829
+[Info   :COTDTracker] Player ping: Time: 47,23786
+[Info   :COTDTracker] Player [CTR]GuAlexItar: Time: 47,31268
+[Info   :COTDTracker] Player Hi Im Yolo: Time: 47,48101
+[Info   :COTDTracker] Player [CSC] variableferret: Time: 47,55215
+[Info   :COTDTracker] Player aizpun: Time: 47,57769
+[Info   :COTDTracker] Player gilgool: Time: 47,57874
+[Info   :COTDTracker] Player [ZET]Mr Croc: Time: 47,58254
+[Info   :COTDTracker] Player Noxitu: Time: 47,66657
+[Info   :COTDTracker] Player [CSC]K410K3N: Time: 47,8066
+[Info   :COTDTracker] Player Six: Time: 47,85045
+[Info   :COTDTracker] Player MAGS3: Time: 48,08293
+[Info   :COTDTracker] Player St Nicholas: Time: 48,1997
+[Info   :COTDTracker] Player FINSTER83: Time: 48,20183
+[Info   :COTDTracker] Player Matic_D: Time: 48,24813
+[Info   :COTDTracker] Player kentback: Time: 48,31764
+[Info   :COTDTracker] Player [CSC] DeeDeeNaNaNa: Time: 48,42492
+[Info   :COTDTracker] Player Tudge Boat: Time: 48,58963
+[Info   :COTDTracker] Player [SLOW]Zeus: Time: 48,67849
+[Info   :COTDTracker] Player DeiRex: Time: 48,73426
+[Info   :COTDTracker] Player Ruckooe: Time: 48,83662
+[Info   :COTDTracker] Player [ZET] Wheelie: Time: 48,86887
+[Info   :COTDTracker] Player SuperHeavy: Time: 48,94715
+[Info   :COTDTracker] Player Hunter: Time: 48,95615
+[Info   :COTDTracker] Player JayTheGamer: Time: 49,72657
+[Info   :COTDTracker] Player timesprout: Time: 49,87286
+[Info   :COTDTracker] Player Axo: Time: 50,90434
+[Info   :COTDTracker] Player een: Time: 52,11348
+[Info   :COTDTracker] Player MackCheesy: Time: DNF
+[Info   :COTDTracker] Eliminating DNF: MackCheesy
+[Info   :COTDTracker] Eliminated 1 DNF players
+[Info   :COTDTracker] Eliminating on time: een
+[Info   :COTDTracker] Eliminating on time: Axo
+[Info   :COTDTracker] Eliminating on time: timesprout
+[Info   :COTDTracker] Eliminating on time: JayTheGamer
+[Info   :COTDTracker] Eliminating on time: Hunter
+[Info   :COTDTracker] Eliminating 6 players: 
+[Info   :COTDTracker] MackCheesy
+[Info   :COTDTracker] een
+[Info   :COTDTracker] Axo
+[Info   :COTDTracker] timesprout
+[Info   :COTDTracker] JayTheGamer
+[Info   :COTDTracker] Hunter
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player Jake: Time: 45,85167
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 45,93586
+[Info   :COTDTracker] Player justMaki: Time: 45,98615
+[Info   :COTDTracker] Player RoundNzt: Time: 46,03686
+[Info   :COTDTracker] Player Lexer: Time: 46,03843
+[Info   :COTDTracker] Player Minkus: Time: 46,05116
+[Info   :COTDTracker] Player [CSC]Tommygaming: Time: 46,16795
+[Info   :COTDTracker] Player [KBW]microways: Time: 46,17592
+[Info   :COTDTracker] Player [ZET]Stick: Time: 46,2352
+[Info   :COTDTracker] Player MALIYO: Time: 46,31326
+[Info   :COTDTracker] Player Renergy: Time: 46,32035
+[Info   :COTDTracker] Player yyrrrb: Time: 46,40853
+[Info   :COTDTracker] Player [WASH] Quickracer10: Time: 46,48761
+[Info   :COTDTracker] Player Noweki: Time: 46,6083
+[Info   :COTDTracker] Player [T7]Heart: Time: 46,93938
+[Info   :COTDTracker] Player ping: Time: 46,95882
+[Info   :COTDTracker] Player aizpun: Time: 46,96798
+[Info   :COTDTracker] Player [CTR]GuAlexItar: Time: 47,0657
+[Info   :COTDTracker] Player Hi Im Yolo: Time: 47,0788
+[Info   :COTDTracker] Player St Nicholas: Time: 47,27839
+[Info   :COTDTracker] Player [MMM]Victor: Time: 47,35082
+[Info   :COTDTracker] Player MAGS3: Time: 47,36238
+[Info   :COTDTracker] Player [CSC] DeeDeeNaNaNa: Time: 47,49613
+[Info   :COTDTracker] Player Noxitu: Time: 47,6934
+[Info   :COTDTracker] Player DeiRex: Time: 47,91354
+[Info   :COTDTracker] Player FINSTER83: Time: 47,92315
+[Info   :COTDTracker] Player Six: Time: 47,94163
+[Info   :COTDTracker] Player Tudge Boat: Time: 47,95095
+[Info   :COTDTracker] Player [CSC] variableferret: Time: 47,99827
+[Info   :COTDTracker] Player [SLOW]Zeus: Time: 48,0154
+[Info   :COTDTracker] Player [ZET]Mr Croc: Time: 48,13123
+[Info   :COTDTracker] Player [ZET] Wheelie: Time: 48,20324
+[Info   :COTDTracker] Player gilgool: Time: 48,42098
+[Info   :COTDTracker] Player SuperHeavy: Time: 48,43331
+[Info   :COTDTracker] Player Matic_D: Time: 48,59845
+[Info   :COTDTracker] Player Ruckooe: Time: 50,20407
+[Info   :COTDTracker] Player [CSC]K410K3N: Time: DNF
+[Info   :COTDTracker] Player kentback: Time: DNF
+[Info   :COTDTracker] Eliminating DNF: kentback
+[Info   :COTDTracker] Eliminating DNF: [CSC]K410K3N
+[Info   :COTDTracker] Eliminated 2 DNF players
+[Info   :COTDTracker] Eliminating on time: Ruckooe
+[Info   :COTDTracker] Eliminating on time: Matic_D
+[Info   :COTDTracker] Eliminating on time: SuperHeavy
+[Info   :COTDTracker] Eliminating on time: gilgool
+[Info   :COTDTracker] Eliminating 6 players: 
+[Info   :COTDTracker] kentback
+[Info   :COTDTracker] [CSC]K410K3N
+[Info   :COTDTracker] Ruckooe
+[Info   :COTDTracker] Matic_D
+[Info   :COTDTracker] SuperHeavy
+[Info   :COTDTracker] gilgool
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player Jake: Time: 46,00225
+[Info   :COTDTracker] Player justMaki: Time: 46,05355
+[Info   :COTDTracker] Player [ZET]Stick: Time: 46,08644
+[Info   :COTDTracker] Player Minkus: Time: 46,1311
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 46,13203
+[Info   :COTDTracker] Player Lexer: Time: 46,20068
+[Info   :COTDTracker] Player MALIYO: Time: 46,22528
+[Info   :COTDTracker] Player [WASH] Quickracer10: Time: 46,26895
+[Info   :COTDTracker] Player RoundNzt: Time: 46,31956
+[Info   :COTDTracker] Player Noweki: Time: 46,33544
+[Info   :COTDTracker] Player [KBW]microways: Time: 46,38905
+[Info   :COTDTracker] Player Renergy: Time: 46,419
+[Info   :COTDTracker] Player [CSC]Tommygaming: Time: 46,45537
+[Info   :COTDTracker] Player yyrrrb: Time: 46,66474
+[Info   :COTDTracker] Player [MMM]Victor: Time: 46,68682
+[Info   :COTDTracker] Player [ZET]Mr Croc: Time: 46,77674
+[Info   :COTDTracker] Player ping: Time: 46,86172
+[Info   :COTDTracker] Player [T7]Heart: Time: 47,03931
+[Info   :COTDTracker] Player Tudge Boat: Time: 47,19124
+[Info   :COTDTracker] Player Hi Im Yolo: Time: 47,2163
+[Info   :COTDTracker] Player [CSC] variableferret: Time: 47,22407
+[Info   :COTDTracker] Player Noxitu: Time: 47,24194
+[Info   :COTDTracker] Player aizpun: Time: 47,38871
+[Info   :COTDTracker] Player DeiRex: Time: 47,41744
+[Info   :COTDTracker] Player St Nicholas: Time: 47,4296
+[Info   :COTDTracker] Player [CTR]GuAlexItar: Time: 47,4631
+[Info   :COTDTracker] Player [SLOW]Zeus: Time: 47,77036
+[Info   :COTDTracker] Player [CSC] DeeDeeNaNaNa: Time: 47,87802
+[Info   :COTDTracker] Player MAGS3: Time: 47,89228
+[Info   :COTDTracker] Player FINSTER83: Time: 48,13638
+[Info   :COTDTracker] Player Six: Time: 48,27874
+[Info   :COTDTracker] Player [ZET] Wheelie: Time: DNF
+[Info   :COTDTracker] Eliminating DNF: [ZET] Wheelie
+[Info   :COTDTracker] Eliminated 1 DNF players
+[Info   :COTDTracker] Eliminating on time: Six
+[Info   :COTDTracker] Eliminating on time: FINSTER83
+[Info   :COTDTracker] Eliminating on time: MAGS3
+[Info   :COTDTracker] Eliminating on time: [CSC] DeeDeeNaNaNa
+[Info   :COTDTracker] Eliminating on time: [SLOW]Zeus
+[Info   :COTDTracker] Eliminating 6 players: 
+[Info   :COTDTracker] [ZET] Wheelie
+[Info   :COTDTracker] Six
+[Info   :COTDTracker] FINSTER83
+[Info   :COTDTracker] MAGS3
+[Info   :COTDTracker] [CSC] DeeDeeNaNaNa
+[Info   :COTDTracker] [SLOW]Zeus
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 45,88773
+[Info   :COTDTracker] Player Jake: Time: 45,945
+[Info   :COTDTracker] Player justMaki: Time: 46,1203
+[Info   :COTDTracker] Player [KBW]microways: Time: 46,14802
+[Info   :COTDTracker] Player Minkus: Time: 46,17372
+[Info   :COTDTracker] Player Lexer: Time: 46,25189
+[Info   :COTDTracker] Player Renergy: Time: 46,28474
+[Info   :COTDTracker] Player Noweki: Time: 46,33034
+[Info   :COTDTracker] Player [ZET]Stick: Time: 46,33362
+[Info   :COTDTracker] Player [CSC]Tommygaming: Time: 46,33577
+[Info   :COTDTracker] Player [CTR]GuAlexItar: Time: 46,37703
+[Info   :COTDTracker] Player RoundNzt: Time: 46,37914
+[Info   :COTDTracker] Player MALIYO: Time: 46,47602
+[Info   :COTDTracker] Player [WASH] Quickracer10: Time: 46,531
+[Info   :COTDTracker] Player yyrrrb: Time: 46,58176
+[Info   :COTDTracker] Player ping: Time: 46,88651
+[Info   :COTDTracker] Player [T7]Heart: Time: 46,9403
+[Info   :COTDTracker] Player [MMM]Victor: Time: 47,00391
+[Info   :COTDTracker] Player Hi Im Yolo: Time: 47,03893
+[Info   :COTDTracker] Player St Nicholas: Time: 47,0541
+[Info   :COTDTracker] Player [CSC] variableferret: Time: 47,31977
+[Info   :COTDTracker] Player Noxitu: Time: 47,48913
+[Info   :COTDTracker] Player [ZET]Mr Croc: Time: 47,77393
+[Info   :COTDTracker] Player aizpun: Time: 47,85533
+[Info   :COTDTracker] Player DeiRex: Time: 47,88315
+[Info   :COTDTracker] Player Tudge Boat: Time: DNF
+[Info   :COTDTracker] Eliminating DNF: Tudge Boat
+[Info   :COTDTracker] Eliminated 1 DNF players
+[Info   :COTDTracker] Eliminating on time: DeiRex
+[Info   :COTDTracker] Eliminating on time: aizpun
+[Info   :COTDTracker] Eliminating on time: [ZET]Mr Croc
+[Info   :COTDTracker] Eliminating 4 players: 
+[Info   :COTDTracker] Tudge Boat
+[Info   :COTDTracker] DeiRex
+[Info   :COTDTracker] aizpun
+[Info   :COTDTracker] [ZET]Mr Croc
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player Lexer: Time: 45,73416
+[Info   :COTDTracker] Player Jake: Time: 45,95937
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 45,97107
+[Info   :COTDTracker] Player Minkus: Time: 46,02566
+[Info   :COTDTracker] Player [ZET]Stick: Time: 46,07885
+[Info   :COTDTracker] Player [WASH] Quickracer10: Time: 46,12159
+[Info   :COTDTracker] Player RoundNzt: Time: 46,14643
+[Info   :COTDTracker] Player justMaki: Time: 46,15477
+[Info   :COTDTracker] Player Renergy: Time: 46,16003
+[Info   :COTDTracker] Player [KBW]microways: Time: 46,18611
+[Info   :COTDTracker] Player Noweki: Time: 46,24195
+[Info   :COTDTracker] Player MALIYO: Time: 46,33195
+[Info   :COTDTracker] Player [CSC]Tommygaming: Time: 46,45842
+[Info   :COTDTracker] Player [MMM]Victor: Time: 46,53848
+[Info   :COTDTracker] Player yyrrrb: Time: 46,68675
+[Info   :COTDTracker] Player [CSC] variableferret: Time: 46,74247
+[Info   :COTDTracker] Player [CTR]GuAlexItar: Time: 46,90126
+[Info   :COTDTracker] Player St Nicholas: Time: 46,97676
+[Info   :COTDTracker] Player [T7]Heart: Time: 47,10103
+[Info   :COTDTracker] Player Hi Im Yolo: Time: 47,18424
+[Info   :COTDTracker] Player Noxitu: Time: 47,23521
+[Info   :COTDTracker] Player ping: Time: DNF
+[Info   :COTDTracker] Eliminating DNF: ping
+[Info   :COTDTracker] Eliminated 1 DNF players
+[Info   :COTDTracker] Eliminating on time: Noxitu
+[Info   :COTDTracker] Eliminating on time: Hi Im Yolo
+[Info   :COTDTracker] Eliminating on time: [T7]Heart
+[Info   :COTDTracker] Eliminating 4 players: 
+[Info   :COTDTracker] ping
+[Info   :COTDTracker] Noxitu
+[Info   :COTDTracker] Hi Im Yolo
+[Info   :COTDTracker] [T7]Heart
+[Info   :COTDTracker] Running update tab leaderboard function
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player [CSC]Tommygaming: Time: 45,91723
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 45,92581
+[Info   :COTDTracker] Player [KBW]microways: Time: 45,94676
+[Info   :COTDTracker] Player Jake: Time: 45,94825
+[Info   :COTDTracker] Player justMaki: Time: 45,95077
+[Info   :COTDTracker] Player [ZET]Stick: Time: 46,03492
+[Info   :COTDTracker] Player [WASH] Quickracer10: Time: 46,08247
+[Info   :COTDTracker] Player Noweki: Time: 46,08673
+[Info   :COTDTracker] Player RoundNzt: Time: 46,08689
+[Info   :COTDTracker] Player Renergy: Time: 46,19791
+[Info   :COTDTracker] Player MALIYO: Time: 46,29747
+[Info   :COTDTracker] Player Minkus: Time: 46,33287
+[Info   :COTDTracker] Player Lexer: Time: 46,34188
+[Info   :COTDTracker] Player [CTR]GuAlexItar: Time: 46,39346
+[Info   :COTDTracker] Player yyrrrb: Time: 46,40043
+[Info   :COTDTracker] Player [MMM]Victor: Time: 46,46722
+[Info   :COTDTracker] Player [CSC] variableferret: Time: 46,92752
+[Info   :COTDTracker] Player St Nicholas: Time: 47,04069
+[Info   :COTDTracker] Eliminated 0 DNF players
+[Info   :COTDTracker] Eliminating on time: St Nicholas
+[Info   :COTDTracker] Eliminating on time: [CSC] variableferret
+[Info   :COTDTracker] Eliminating on time: [MMM]Victor
+[Info   :COTDTracker] Eliminating on time: yyrrrb
+[Info   :COTDTracker] Eliminating 4 players: 
+[Info   :COTDTracker] St Nicholas
+[Info   :COTDTracker] [CSC] variableferret
+[Info   :COTDTracker] [MMM]Victor
+[Info   :COTDTracker] yyrrrb
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player Jake: Time: 45,887
+[Info   :COTDTracker] Player justMaki: Time: 45,92119
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 45,95247
+[Info   :COTDTracker] Player Minkus: Time: 46,04186
+[Info   :COTDTracker] Player Lexer: Time: 46,04476
+[Info   :COTDTracker] Player [KBW]microways: Time: 46,09578
+[Info   :COTDTracker] Player Noweki: Time: 46,10977
+[Info   :COTDTracker] Player [WASH] Quickracer10: Time: 46,18218
+[Info   :COTDTracker] Player RoundNzt: Time: 46,20967
+[Info   :COTDTracker] Player MALIYO: Time: 46,22063
+[Info   :COTDTracker] Player [CTR]GuAlexItar: Time: 46,34373
+[Info   :COTDTracker] Player [ZET]Stick: Time: 46,58732
+[Info   :COTDTracker] Player Renergy: Time: 46,67739
+[Info   :COTDTracker] Player [CSC]Tommygaming: Time: 47,06145
+[Info   :COTDTracker] Eliminated 0 DNF players
+[Info   :COTDTracker] Eliminating on time: [CSC]Tommygaming
+[Info   :COTDTracker] Eliminating on time: Renergy
+[Info   :COTDTracker] Eliminating 2 players: 
+[Info   :COTDTracker] [CSC]Tommygaming
+[Info   :COTDTracker] Renergy
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player Jake: Time: 45,80062
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 45,95956
+[Info   :COTDTracker] Player Minkus: Time: 46,02307
+[Info   :COTDTracker] Player justMaki: Time: 46,03814
+[Info   :COTDTracker] Player [WASH] Quickracer10: Time: 46,09778
+[Info   :COTDTracker] Player [KBW]microways: Time: 46,11271
+[Info   :COTDTracker] Player MALIYO: Time: 46,12381
+[Info   :COTDTracker] Player RoundNzt: Time: 46,1563
+[Info   :COTDTracker] Player [ZET]Stick: Time: 46,15821
+[Info   :COTDTracker] Player Noweki: Time: 46,16021
+[Info   :COTDTracker] Player Lexer: Time: 46,22002
+[Info   :COTDTracker] Player [CTR]GuAlexItar: Time: 46,49667
+[Info   :COTDTracker] Eliminated 0 DNF players
+[Info   :COTDTracker] Eliminating on time: [CTR]GuAlexItar
+[Info   :COTDTracker] Eliminating on time: Lexer
+[Info   :COTDTracker] Eliminating 2 players: 
+[Info   :COTDTracker] [CTR]GuAlexItar
+[Info   :COTDTracker] Lexer
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player Jake: Time: 45,7404
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 45,85711
+[Info   :COTDTracker] Player [KBW]microways: Time: 46,00028
+[Info   :COTDTracker] Player Noweki: Time: 46,07097
+[Info   :COTDTracker] Player justMaki: Time: 46,10469
+[Info   :COTDTracker] Player [ZET]Stick: Time: 46,14177
+[Info   :COTDTracker] Player Minkus: Time: 46,14756
+[Info   :COTDTracker] Player MALIYO: Time: 46,29046
+[Info   :COTDTracker] Player RoundNzt: Time: 46,47792
+[Info   :COTDTracker] Player [WASH] Quickracer10: Time: DNF
+[Info   :COTDTracker] Eliminating DNF: [WASH] Quickracer10
+[Info   :COTDTracker] Eliminated 1 DNF players
+[Info   :COTDTracker] Eliminating on time: RoundNzt
+[Info   :COTDTracker] Eliminating 2 players: 
+[Info   :COTDTracker] [WASH] Quickracer10
+[Info   :COTDTracker] RoundNzt
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player Jake: Time: 45,80918
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 45,90279
+[Info   :COTDTracker] Player MALIYO: Time: 45,93676
+[Info   :COTDTracker] Player [KBW]microways: Time: 45,99209
+[Info   :COTDTracker] Player Minkus: Time: 46,05633
+[Info   :COTDTracker] Player justMaki: Time: 46,08101
+[Info   :COTDTracker] Player Noweki: Time: 46,23892
+[Info   :COTDTracker] Player [ZET]Stick: Time: 46,41589
+[Info   :COTDTracker] Eliminated 0 DNF players
+[Info   :COTDTracker] Eliminating on time: [ZET]Stick
+[Info   :COTDTracker] Eliminating on time: Noweki
+[Info   :COTDTracker] Eliminating 2 players: 
+[Info   :COTDTracker] [ZET]Stick
+[Info   :COTDTracker] Noweki
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player justMaki: Time: 45,75233
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 45,8626
+[Info   :COTDTracker] Player [KBW]microways: Time: 45,92864
+[Info   :COTDTracker] Player Jake: Time: 45,99384
+[Info   :COTDTracker] Player MALIYO: Time: 46,18181
+[Info   :COTDTracker] Player Minkus: Time: 46,18532
+[Info   :COTDTracker] Eliminated 0 DNF players
+[Info   :COTDTracker] Eliminating on time: Minkus
+[Info   :COTDTracker] Eliminating 1 players: 
+[Info   :COTDTracker] Minkus
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 45,76433
+[Info   :COTDTracker] Player Jake: Time: 45,79006
+[Info   :COTDTracker] Player justMaki: Time: 45,9118
+[Info   :COTDTracker] Player [KBW]microways: Time: 46,06398
+[Info   :COTDTracker] Player MALIYO: Time: 46,11463
+[Info   :COTDTracker] Eliminated 0 DNF players
+[Info   :COTDTracker] Eliminating on time: MALIYO
+[Info   :COTDTracker] Eliminating 1 players: 
+[Info   :COTDTracker] MALIYO
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player Jake: Time: 45,73501
+[Info   :COTDTracker] Player justMaki: Time: 45,8979
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 45,91968
+[Info   :COTDTracker] Player [KBW]microways: Time: DNF
+[Info   :COTDTracker] Eliminating DNF: [KBW]microways
+[Info   :COTDTracker] Eliminated 1 DNF players
+[Info   :COTDTracker] Eliminating 1 players: 
+[Info   :COTDTracker] [KBW]microways
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 45,75393
+[Info   :COTDTracker] Player justMaki: Time: 45,84012
+[Info   :COTDTracker] Player Jake: Time: DNF
+[Info   :COTDTracker] Eliminating DNF: Jake
+[Info   :COTDTracker] Eliminated 1 DNF players
+[Info   :COTDTracker] Eliminating 1 players: 
+[Info   :COTDTracker] Jake
+[Info   :COTDTracker] Doing eliminations with leaderboard:
+[Info   :COTDTracker] Player [KBW]Kernkob: Time: 45,7038
+[Info   :COTDTracker] Player justMaki: Time: 45,87156
+[Info   :COTDTracker] Eliminated 0 DNF players
+[Info   :COTDTracker] Eliminating on time: justMaki
+[Info   :COTDTracker] Eliminating 1 players: 
+[Info   :COTDTracker] justMaki
