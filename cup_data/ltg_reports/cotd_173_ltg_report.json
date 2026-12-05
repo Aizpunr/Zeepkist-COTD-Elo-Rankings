@@ -1,7 +1,7 @@
 {
   "cup": "COTD 173",
   "cup_num": 173,
-  "dry_run": false,
+  "dry_run": true,
   "cup_tracker_rounds": 12,
   "livelog_rounds": 12,
   "matched_rounds": 12,
@@ -369,14 +369,8 @@
     "changes": []
   },
   "steam_ids_merge": {
-    "added": [
-      {
-        "canonical": "Geoloco",
-        "sid": "76561198085814322",
-        "observed_as": "Geoloco"
-      }
-    ],
-    "confirmed_count": 270,
+    "added": [],
+    "confirmed_count": 271,
     "conflicts": [],
     "unresolved": [
       {
