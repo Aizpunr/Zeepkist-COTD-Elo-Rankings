@@ -1136,6 +1136,10 @@
     "steam_id": "76561199180150756",
     "aliases": []
   },
+  "Geoloco": {
+    "steam_id": "76561198085814322",
+    "aliases": []
+  },
   "Gerfboy": {
     "steam_id": "76561197999439372",
     "aliases": []
@@ -2755,7 +2759,8 @@
       "[CD] Jakie",
       "[ZET] Jakie",
       "shattersmith",
-      "null/plexus"
+      "null/plexus",
+      "Reverie Shattersmith"
     ]
   },
   "Sheriff": {
@@ -2893,7 +2898,8 @@
       "tatari_lover2008",
       "New Player2msjn",
       "shmoogl",
-      "[KURK]shmoogl"
+      "[KURK]shmoogl",
+      "hi guys"
     ]
   },
   "Stick": {
