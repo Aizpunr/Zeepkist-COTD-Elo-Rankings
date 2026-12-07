@@ -87,8 +87,10 @@ def main():
     out = {'years': {}, 'current_year': current}
     for y in sorted(years):
         cups = years[y]
-        w = E.compute_weighted_elo(cups)
-        st = E.compute_player_stats(cups)
+        # no_ghosts, as the main page's race: a shared account's result is
+        # credited to the real player only (clycl's COTD 93 win is Kernkob's)
+        w = E.compute_weighted_elo(cups, no_ghosts=True)
+        st = E.compute_player_stats(cups, no_ghosts=True)
         lst = E.build_all_list(w, st, cups, min_cups=1, no_decay=True)
         lst = [p for p in lst if p['c'] >= MIN_CUPS or (p['g'] + p['s'] + p['z']) > 0]
         nums = [E.cup_num(c['name']) for c in cups]

@@ -87,3 +87,23 @@ def test_players_pass_the_race_filter_and_are_sorted(data):
         assert all(p['c'] >= fy.MIN_CUPS or p['g'] + p['s'] + p['z'] > 0 for p in ps), y
         assert [p['a'] for p in ps] == sorted((p['a'] for p in ps), reverse=True), y
         assert Y['lead_changes'][-1][1] == ps[0]['n'], y  # the final leader is the champion
+
+
+def test_shared_accounts_are_not_listed_as_players(data):
+    """A ghost account ("clycl (elo=Kernkob)" in the xlsx) is credited to the
+    real player, as on the main page's race; the account itself must not appear
+    with that result. COTD 93: clycl's win is Kernkob's."""
+    path = os.path.join(REPO, 'elo_results.json')
+    if not os.path.exists(path):
+        pytest.skip('elo_results.json not built')
+    with open(path, encoding='utf-8') as f:
+        ghosts = json.load(f).get('ghosts', {})
+    for y, Y in data['years'].items():
+        by_name = {p['n']: p for p in Y['players']}
+        for cup, entries in ghosts.items():
+            for pos, ghost, real in entries:
+                g = by_name.get(ghost)
+                if g is None:
+                    continue
+                num = cup_num(cup)
+                assert not any(h['c'] == num and h['p'] == pos for h in g['h']), (y, cup, ghost)
