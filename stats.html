@@ -118,6 +118,13 @@ font-family:var(--mono);font-size:11px;font-weight:600;color:var(--muted)}
   <div id="miniFastest"></div>
 </a>
 
+<!-- Former Years card -->
+<a href="former_years.html" class="stat-card" id="formerYearsCard">
+  <div class="card-title" style="background:linear-gradient(135deg,#f59e0b,#ef4444);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Former Years</div>
+  <div class="card-desc">Three seasons, three champions: how each year's race was won</div>
+  <div id="miniFormerYears"></div>
+</a>
+
 <!-- What-If ELO card -->
 <a href="whatif.html" class="stat-card" id="whatifCard">
   <div class="card-title" style="background:linear-gradient(135deg,#8b5cf6,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">What-If ELO</div>
@@ -325,6 +332,30 @@ fetch('fastest.json').then(r=>r.json()).then(data=>{
         <th style="text-align:left;padding-bottom:6px">Player</th>
         <th style="text-align:right;padding-bottom:6px">FTs</th>
         <th style="text-align:right;padding-bottom:6px">%</th>
+      </tr></thead>
+      <tbody>${rows}</tbody>
+    </table>`;
+}).catch(()=>{});
+
+// Former Years: champion per season
+fetch('former_years.json').then(r=>r.json()).then(data=>{
+  const years=Object.keys(data.years).sort().reverse();
+  const rows=years.map(y=>{
+    const ps=data.years[y].players, c=ps[0], r=ps[1];
+    const gap=r?(c.a-r.a).toFixed(1):'';
+    return `<tr>
+    <td style="color:var(--muted);text-align:right;padding-right:8px">${y}</td>
+    <td style="font-weight:600">${c.n}</td>
+    <td style="text-align:right;color:#f59e0b">${c.a.toFixed(0)}</td>
+    <td style="text-align:right;color:var(--muted)">+${gap}</td>
+  </tr>`;}).join('');
+  document.getElementById('miniFormerYears').innerHTML=`
+    <table style="width:100%;font-family:var(--mono);font-size:11px;border-collapse:collapse">
+      <thead><tr style="color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:1px">
+        <th style="text-align:right;padding-right:8px;padding-bottom:6px">Year</th>
+        <th style="text-align:left;padding-bottom:6px">Champion</th>
+        <th style="text-align:right;padding-bottom:6px">ELO</th>
+        <th style="text-align:right;padding-bottom:6px">Gap</th>
       </tr></thead>
       <tbody>${rows}</tbody>
     </table>`;

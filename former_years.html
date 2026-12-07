@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Former Years | Zeepkist COTD</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📅</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#08080d;--surface:rgba(255,255,255,0.02);--border:rgba(255,255,255,0.06);
+--text:#e5e7eb;--dim:#9ca3af;--muted:#6b7280;--dark:#4b5563;
+--mono:'JetBrains Mono',monospace;--accent:#f59e0b;--red:#ef4444;--green:#10b981;--blue:#3b82f6;--purple:#8b5cf6;
+--grad:linear-gradient(135deg,#f59e0b,#ef4444)}
+html{background:var(--bg);color:var(--text)}
+body{font-family:'Space Grotesk',system-ui,sans-serif;min-height:100vh;padding:20px 12px}
+::selection{background:rgba(245,158,11,0.3)}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.1);border-radius:3px}
+.container{max-width:1000px;margin:0 auto}
+
+h1{text-align:center;font-size:32px;font-weight:800;margin-bottom:4px;
+background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.sub{text-align:center;font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:24px}
+.back-link{display:inline-block;font-family:var(--mono);font-size:12px;color:var(--muted);text-decoration:none;margin-bottom:16px}
+.back-link:hover{color:var(--text)}
+
+/* Year tabs */
+.years{display:flex;justify-content:center;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.year-tab{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:8px 18px;cursor:pointer;
+font-family:var(--mono);font-size:14px;font-weight:700;color:var(--dim);transition:all .15s}
+.year-tab:hover{color:var(--text);border-color:rgba(255,255,255,0.14)}
+.year-tab.active{color:var(--accent);border-color:rgba(245,158,11,0.5);background:rgba(245,158,11,0.08)}
+.year-meta{text-align:center;font-family:var(--mono);font-size:11px;color:var(--dark);margin:-10px 0 18px}
+
+/* Pills */
+.pills{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:20px}
+.pill{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:10px 12px;text-align:center}
+.pill .pill-label{font-size:12px;font-weight:700;margin-bottom:4px;text-transform:uppercase;letter-spacing:1px}
+.pill .pill-who{font-size:16px;font-weight:700}
+.pill .pill-val{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:3px}
+
+/* Chart */
+.chart-box{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 14px 10px;margin-bottom:20px}
+.chart-title{font-family:var(--mono);font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.chart-title span{color:var(--dark);text-transform:none;letter-spacing:0}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;padding:3px 9px;border-radius:12px;
+border:1px solid var(--border);background:rgba(255,255,255,0.02);color:var(--dim);cursor:pointer;user-select:none}
+.chip .dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.chip.off{opacity:.4}
+.chip:hover{border-color:rgba(255,255,255,0.18);color:var(--text)}
+.chart-wrap{position:relative}
+canvas{display:block;width:100%}
+.tooltip{position:absolute;display:none;pointer-events:none;background:rgba(10,10,16,0.95);border:1px solid rgba(255,255,255,0.12);
+border-radius:8px;padding:8px 10px;font-family:var(--mono);font-size:11px;line-height:1.5;z-index:5;min-width:140px}
+.tooltip .t-cup{color:var(--muted);font-size:10px;margin-bottom:3px}
+.tooltip .t-row{display:flex;justify-content:space-between;gap:12px}
+.tooltip .t-pos{color:var(--muted)}
+
+/* Controls */
+.controls{display:flex;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.controls input[type="text"]{background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:6px 10px;color:var(--text);font-family:var(--mono);font-size:12px;outline:none;width:180px}
+.controls input[type="text"]:focus{border-color:rgba(245,158,11,0.4)}
+.hint{font-family:var(--mono);font-size:10px;color:var(--dark)}
+.count{font-family:var(--mono);font-size:11px;color:var(--dark);margin-left:auto}
+
+/* Table */
+table{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:12px;table-layout:fixed}
+thead th{text-align:left;padding:8px 6px;font-size:10px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap;border-bottom:1px solid var(--border)}
+thead th:hover{color:var(--text)}
+thead th.sorted-asc::after{content:' ▲';color:var(--accent)}
+thead th.sorted-desc::after{content:' ▼';color:var(--accent)}
+tbody tr{border-bottom:1px solid rgba(255,255,255,0.02);cursor:pointer}
+tbody tr:hover{background:rgba(255,255,255,0.03)}
+tr.drawn{background:rgba(245,158,11,0.05)}
+td{padding:6px;vertical-align:middle}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+td.rank{color:var(--muted);text-align:right}
+td.pname{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+td.pname .dot{width:7px;height:7px;border-radius:50%;display:inline-block;margin-right:6px;vertical-align:middle}
+th.num{text-align:right}
+.pod{color:var(--muted)}.pod b{color:var(--text);font-weight:600}
+.gold{color:#ffd700}.silver{color:#c0c0c0}.bronze{color:#cd7f32}
+
+/* Info */
+.info{font-family:var(--mono);font-size:10px;color:var(--dark);margin-top:20px;padding:12px 0;border-top:1px solid var(--border);line-height:1.6}
+
+@media(max-width:700px){
+  h1{font-size:24px}
+  .pills{grid-template-columns:1fr}
+  table{font-size:11px}
+  th.col-avg,th.col-best,th.col-peak,td.col-avg,td.col-best,td.col-peak{display:none}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<a href="stats.html" class="back-link">&larr; back to cool stats</a>
+<h1>Former Years</h1>
+<div class="sub">The race of every past season, from the first cup of the year to the last</div>
+
+<div class="years" id="years"></div>
+<div class="year-meta" id="yearMeta"></div>
+
+<div class="pills" id="pills"></div>
+
+<div class="chart-box">
+  <div class="chart-title">Race chart <span id="chartHint">Top 8 shown. Click a legend chip or a table row to show or hide a player.</span></div>
+  <div class="legend" id="legend"></div>
+  <div class="chart-wrap"><canvas id="raceCanvas"></canvas><div class="tooltip" id="raceTip"></div></div>
+</div>
+
+<div class="controls">
+  <input type="text" id="search" placeholder="Search player...">
+  <div class="hint">4+ cups in the year or a podium to qualify</div>
+  <div class="count" id="count"></div>
+</div>
+
+<table>
+  <thead><tr>
+    <th data-col="rank" style="width:36px;text-align:right">#</th>
+    <th data-col="name" style="width:170px">Player</th>
+    <th data-col="elo" class="num" style="width:64px">Elo</th>
+    <th data-col="wins" class="num" style="width:50px">Wins</th>
+    <th data-col="podium" class="num" style="width:96px">Podium</th>
+    <th data-col="avg" class="num col-avg" style="width:52px">Avg</th>
+    <th data-col="cups" class="num" style="width:46px">App</th>
+    <th data-col="best" class="num col-best" style="width:46px">Best</th>
+    <th data-col="peak" class="num col-peak" style="width:60px">Peak</th>
+  </tr></thead>
+  <tbody id="tbody"></tbody>
+</table>
+
+<div class="info">
+  <strong>How it works:</strong> the same system as the main page's yearly Race, applied to each closed year on its own.
+  Weighted ELO restarts at 1500 at the first regular cup of the year and runs to the last one, with no inactivity decay.
+  Troll and Roulette cups do not count. Players need 4 cups in the year or a podium to appear.<br><br>
+  <strong>Lead changes</strong> count the cups after which a different player topped the table. The chart shows each player's rating after every cup they played.
+  Early cups swing hard because everyone starts equal; the last cup decides the year.
+</div>
+</div>
+
+<script>
+const customColors={"Lexer":"#22c55e","Sandals":"#aa55ff","GuAlexItar":"#f5c842","justMaki":"#dc2626","Minkus":"#dc2626","Kernkob":"#facc15","Quickracer10":"#15803d","Hydro":"#22d3ee","JakeAdjacent":"#15803d","PandaMane":"#3b82f6","RoundNzt":"#f97316","agix":"#fb923c","ZOMAN":"#3b82f6","Cbad Cruiser":"#6366f1","jandje":"#f97316","Linzi":"#d946ef","rtube":"#c084fc","Sterben":"#ec4899","Shattersmith":"#f9a8d4"};
+const FALLBACK=["#60a5fa","#34d399","#fbbf24","#f87171","#a78bfa","#f472b6","#2dd4bf","#fb923c","#a3e635","#e879f9","#38bdf8","#fcd34d"];
+const TOP_N=8;
+
+let DATA=null, year=null, players=[], drawn=new Set(), colorOf={};
+let sortCol='rank', sortDir=1;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+fetch('former_years.json?v='+Date.now()).then(r=>r.json()).then(data=>{
+  DATA=data;
+  const years=Object.keys(data.years).sort().reverse();
+  const want=new URLSearchParams(location.search).get('year');
+  year=years.includes(want)?want:years[0];
+  renderTabs(years);
+  loadYear();
+});
+
+function renderTabs(years){
+  document.getElementById('years').innerHTML=years.map(y=>
+    `<button class="year-tab${y===year?' active':''}" data-year="${y}">${y}</button>`).join('');
+  document.querySelectorAll('.year-tab').forEach(b=>b.onclick=()=>{
+    year=b.dataset.year;
+    history.replaceState(null,'','?year='+year);
+    document.querySelectorAll('.year-tab').forEach(x=>x.classList.toggle('active',x.dataset.year===year));
+    loadYear();
+  });
+}
+
+function loadYear(){
+  const Y=DATA.years[year];
+  players=Y.players.map((p,i)=>({...p,rank:i+1,podium:p.g+p.s+p.z}));
+  colorOf={};
+  let fi=0;
+  players.forEach(p=>{ colorOf[p.n]=customColors[p.n]||FALLBACK[(fi++)%FALLBACK.length]; });
+  drawn=new Set(players.slice(0,TOP_N).map(p=>p.n));
+  sortCol='rank'; sortDir=1;
+  document.getElementById('search').value='';
+  document.getElementById('yearMeta').textContent=
+    `COTD ${Y.first_cup} to COTD ${Y.last_cup} · ${Y.n_cups} cups · ${Y.first_date} to ${Y.last_date} · ${players.length} qualified players`;
+  renderPills(Y);
+  render();
+}
+
+function renderPills(Y){
+  const c=players[0], r=players[1];
+  const ch=Y.lead_changes||[];
+  const changes=Math.max(0,ch.length-1);
+  const ledFrom=ch.length?ch[ch.length-1][0]:Y.first_cup;
+  const lastCup=ledFrom===Y.last_cup;
+  const leaders=new Set(ch.map(x=>x[1])).size;
+  const gap=r?(c.a-r.a).toFixed(1):'';
+  document.getElementById('pills').innerHTML=`
+    <div class="pill"><div class="pill-label gold">Champion</div>
+      <div class="pill-who" style="color:${colorOf[c.n]}">${esc(c.n)}</div>
+      <div class="pill-val">${c.a.toFixed(1)} ELO · ${c.w} win${c.w===1?'':'s'} · ${c.c} cups</div></div>
+    <div class="pill"><div class="pill-label silver">Runner-up</div>
+      <div class="pill-who" style="color:${r?colorOf[r.n]:''}">${r?esc(r.n):'—'}</div>
+      <div class="pill-val">${r?`${r.a.toFixed(1)} ELO · ${gap} behind`:''}</div></div>
+    <div class="pill"><div class="pill-label" style="color:var(--accent)">Lead changes</div>
+      <div class="pill-who">${changes}</div>
+      <div class="pill-val">${leaders} different leader${leaders===1?'':'s'} · ${lastCup?'decided at the final cup':`${esc(c.n)} led from COTD ${ledFrom}`}</div></div>`;
+}
+
+document.getElementById('search').addEventListener('input',render);
+document.querySelectorAll('th[data-col]').forEach(th=>{
+  th.addEventListener('click',()=>{
+    const col=th.dataset.col;
+    if(col===sortCol) sortDir*=-1;
+    else { sortCol=col; sortDir=(col==='name'||col==='rank'||col==='avg'||col==='best')?1:-1; }
+    render();
+  });
+});
+
+function render(){
+  const q=document.getElementById('search').value.toLowerCase();
+  let rows=players.filter(p=>!q||p.n.toLowerCase().includes(q));
+  rows.sort((a,b)=>{
+    switch(sortCol){
+      case 'name': return sortDir*a.n.localeCompare(b.n);
+      case 'rank': return sortDir*(a.rank-b.rank);
+      case 'elo': return -sortDir*(a.a-b.a);
+      case 'wins': return -sortDir*(a.w-b.w)||a.rank-b.rank;
+      case 'podium': return -sortDir*(a.podium-b.podium)||-(a.g-b.g)||a.rank-b.rank;
+      case 'avg': return sortDir*(a.v-b.v);
+      case 'cups': return -sortDir*(a.c-b.c)||a.rank-b.rank;
+      case 'best': return sortDir*((a.b||99)-(b.b||99))||a.rank-b.rank;
+      case 'peak': return -sortDir*(a.p-b.p);
+    }
+    return 0;
+  });
+  document.querySelectorAll('th[data-col]').forEach(th=>{
+    th.classList.remove('sorted-asc','sorted-desc');
+    if(th.dataset.col===sortCol) th.classList.add(sortDir>0?'sorted-asc':'sorted-desc');
+  });
+  const tbody=document.getElementById('tbody');
+  tbody.innerHTML=rows.map(p=>`<tr class="${drawn.has(p.n)?'drawn':''}" data-name="${esc(p.n)}">
+    <td class="rank num">${p.rank}</td>
+    <td class="pname"><span class="dot" style="background:${colorOf[p.n]};opacity:${drawn.has(p.n)?1:.25}"></span><span style="color:${colorOf[p.n]}">${esc(p.n)}</span></td>
+    <td class="num">${p.a.toFixed(1)}</td>
+    <td class="num">${p.w||'—'}</td>
+    <td class="num pod"><span class="gold">${p.g}</span> <span class="silver">${p.s}</span> <span class="bronze">${p.z}</span></td>
+    <td class="num col-avg">${p.v.toFixed(1)}</td>
+    <td class="num">${p.c}</td>
+    <td class="num col-best">${p.b||'—'}</td>
+    <td class="num col-peak">${p.p.toFixed(1)}</td>
+  </tr>`).join('');
+  document.getElementById('count').textContent=rows.length+' players';
+  tbody.querySelectorAll('tr').forEach(tr=>tr.addEventListener('click',()=>toggle(tr.dataset.name)));
+  renderLegend();
+  drawRace();
+}
+
+function toggle(name){
+  if(drawn.has(name)) drawn.delete(name); else drawn.add(name);
+  render();
+}
+
+function renderLegend(){
+  const shown=players.filter(p=>drawn.has(p.n));
+  document.getElementById('legend').innerHTML=shown.map(p=>
+    `<span class="chip" data-name="${esc(p.n)}"><span class="dot" style="background:${colorOf[p.n]}"></span>${esc(p.n)} <span style="color:var(--dark)">${p.a.toFixed(0)}</span></span>`).join('')
+    +(shown.length?'':'<span class="hint">No player selected. Click a row in the table.</span>');
+  document.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>toggle(ch.dataset.name));
+}
+
+function drawStar(ctx,cx,cy,outer,points,inner){
+  ctx.beginPath();
+  for(let i=0;i<points*2;i++){
+    const r=i%2===0?outer:inner, a=Math.PI/points*i-Math.PI/2;
+    const x=cx+Math.cos(a)*r, y=cy+Math.sin(a)*r;
+    i===0?ctx.moveTo(x,y):ctx.lineTo(x,y);
+  }
+  ctx.closePath();
+}
+
+function drawRace(){
+  const Y=DATA.years[year];
+  const wrap=document.querySelector('.chart-wrap');
+  const canvas=document.getElementById('raceCanvas');
+  const tip=document.getElementById('raceTip');
+  const shown=players.filter(p=>drawn.has(p.n));
+  const ctx=canvas.getContext('2d');
+  const dpr=window.devicePixelRatio||1;
+  const W=wrap.getBoundingClientRect().width, H=Math.max(220,Math.min(340,Math.round(W*0.38)));
+  canvas.width=W*dpr; canvas.height=H*dpr;
+  canvas.style.width=W+'px'; canvas.style.height=H+'px';
+  ctx.setTransform(1,0,0,1,0,0); ctx.scale(dpr,dpr);
+  const allR=shown.flatMap(p=>p.h.map(h=>h.r));
+  if(!allR.length){ ctx.clearRect(0,0,W,H); canvas.onmousemove=null; tip.style.display='none'; return; }
+  const vMin=Math.min(...allR,1500)-30, vMax=Math.max(...allR)+20;
+  const cMin=Y.first_cup, cMax=Y.last_cup;
+  const pad={l:46,r:12,t:12,b:28};
+  const xf=n=>pad.l+(n-cMin)/((cMax-cMin)||1)*(W-pad.l-pad.r);
+  const yf=v=>pad.t+(1-(v-vMin)/((vMax-vMin)||1))*(H-pad.t-pad.b);
+  function draw(hl){
+    ctx.clearRect(0,0,W,H);
+    ctx.strokeStyle='rgba(255,255,255,0.06)'; ctx.lineWidth=1;
+    ctx.font="9px 'JetBrains Mono',monospace";
+    for(let i=0;i<=5;i++){
+      const v=vMin+(vMax-vMin)*i/5;
+      ctx.beginPath(); ctx.moveTo(pad.l,yf(v)); ctx.lineTo(W-pad.r,yf(v)); ctx.stroke();
+      ctx.fillStyle='#6b7280'; ctx.textAlign='right'; ctx.fillText(Math.round(v),pad.l-6,yf(v)+3);
+    }
+    if(vMin<1500&&vMax>1500){
+      ctx.strokeStyle='rgba(255,255,255,0.14)'; ctx.setLineDash([4,4]);
+      ctx.beginPath(); ctx.moveTo(pad.l,yf(1500)); ctx.lineTo(W-pad.r,yf(1500)); ctx.stroke(); ctx.setLineDash([]);
+    }
+    ctx.fillStyle='#6b7280'; ctx.textAlign='center';
+    const step=W<500?10:5;
+    const ticks=[cMin]; for(let t=Math.ceil(cMin/step)*step;t<cMax;t+=step){ if(t>cMin&&cMax-t>=2) ticks.push(t); } ticks.push(cMax);
+    ticks.forEach(n=>ctx.fillText('#'+n,xf(n),H-6));
+    if(hl!==null){ ctx.strokeStyle='rgba(255,255,255,0.12)'; ctx.beginPath(); ctx.moveTo(xf(hl),pad.t); ctx.lineTo(xf(hl),H-pad.b); ctx.stroke(); }
+    shown.forEach(p=>{
+      const col=colorOf[p.n], pts=p.h;
+      if(!pts.length) return;
+      ctx.lineJoin='round';
+      ctx.save(); ctx.globalAlpha=0.10; ctx.strokeStyle=col; ctx.lineWidth=6;
+      ctx.beginPath(); pts.forEach((pt,i)=>i===0?ctx.moveTo(xf(pt.c),yf(pt.r)):ctx.lineTo(xf(pt.c),yf(pt.r))); ctx.stroke(); ctx.restore();
+      ctx.strokeStyle=col; ctx.lineWidth=p.rank===1?2.5:1.8;
+      ctx.beginPath(); pts.forEach((pt,i)=>i===0?ctx.moveTo(xf(pt.c),yf(pt.r)):ctx.lineTo(xf(pt.c),yf(pt.r))); ctx.stroke();
+      pts.forEach(pt=>{
+        const isHl=hl!==null&&pt.c===hl;
+        if(pt.p===1){
+          const r=isHl?7:4.5;
+          drawStar(ctx,xf(pt.c),yf(pt.r),r,5,r*0.45);
+          ctx.fillStyle='#ffd700'; ctx.fill(); ctx.strokeStyle='#b8960c'; ctx.lineWidth=isHl?1.5:1; ctx.stroke();
+        } else if(isHl){
+          ctx.beginPath(); ctx.arc(xf(pt.c),yf(pt.r),4.5,0,Math.PI*2);
+          ctx.fillStyle='#fff'; ctx.fill(); ctx.strokeStyle=col; ctx.lineWidth=2; ctx.stroke();
+        } else if(shown.length<=4){
+          ctx.beginPath(); ctx.arc(xf(pt.c),yf(pt.r),2,0,Math.PI*2); ctx.fillStyle=col; ctx.fill();
+        }
+      });
+    });
+  }
+  draw(null);
+  const cups=new Set(shown.flatMap(p=>p.h.map(h=>h.c)));
+  canvas.onmousemove=e=>{
+    const br=canvas.getBoundingClientRect(), mx=e.clientX-br.left;
+    let best=null,minD=Infinity;
+    cups.forEach(c=>{ const d=Math.abs(xf(c)-mx); if(d<minD){minD=d;best=c;} });
+    if(best===null||minD>30){ tip.style.display='none'; draw(null); return; }
+    const at=shown.map(p=>({p,pt:p.h.find(h=>h.c===best)})).filter(x=>x.pt).sort((a,b)=>b.pt.r-a.pt.r);
+    tip.innerHTML=`<div class="t-cup">COTD ${best}</div>`+at.map(x=>
+      `<div class="t-row"><span style="color:${colorOf[x.p.n]}">${esc(x.p.n)}</span><span>${x.pt.r.toFixed(1)} <span class="t-pos">#${x.pt.p}</span></span></div>`).join('');
+    tip.style.display='block';
+    const tw=tip.offsetWidth;
+    tip.style.left=Math.min(Math.max(0,xf(best)-tw/2),W-tw)+'px';
+    tip.style.top=(pad.t)+'px';
+    draw(best);
+  };
+  canvas.onmouseleave=()=>{ tip.style.display='none'; draw(null); };
+}
+
+window.addEventListener('resize',()=>{ if(DATA) drawRace(); });
+</script>
+<script data-goatcounter="https://aizpun.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

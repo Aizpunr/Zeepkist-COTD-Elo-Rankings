@@ -461,6 +461,7 @@ cool_stats = [
     ('elo_stability.py', 'ELO Stability'),
     ('build_stability_history.py', 'Stability History'),
     ('build_fastest.py', 'Fastest Times'),
+    ('build_former_years.py', 'Former Years'),
     ('build_whatif.py', 'What-If ELO'),
     ('build_streaks.py', 'Streak Records'),
     ('build_last_cup.py', 'Last Cup Events'),
