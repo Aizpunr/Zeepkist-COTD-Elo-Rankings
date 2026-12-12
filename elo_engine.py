@@ -312,7 +312,7 @@ CANONICAL = {
     '[Frik] DinoDeano': ['DinoDeano'],
     'Aurum': ['[ARL]Aurum', '[GOLD]Aurum', '[ZPKT]Aurum'],
     'cipi': ['dtmittens'],
-    'brrryy': ['yyrrrb'],
+    'brrryy': ['yyrrrb', 'brrrue', '[ ]brrrue'],
     'Mr Croc': ['[ZET] Mr Croc', '[ZET]Mr Croc'],
     'Nico': ['[EEN] Nico', '[Dino] Rex'],
     'Valco': ['[BORK] Valco'],

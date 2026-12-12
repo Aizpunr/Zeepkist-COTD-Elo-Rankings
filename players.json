@@ -137,6 +137,10 @@
       "TheRockingSheep"
     ]
   },
+  "[Milk]Xenhoa": {
+    "steam_id": "76561198043457011",
+    "aliases": []
+  },
   "[MRBL]dave.ahlersmeyer": {
     "steam_id": "76561199246286043",
     "aliases": []
@@ -555,6 +559,8 @@
     "steam_id": "76561199129302746",
     "aliases": [
       "yyrrrb",
+      "brrrue",
+      "[ ]brrrue",
       "brryyy",
       "brrrryy"
     ]
@@ -2291,6 +2297,13 @@
       "[WAM]Odist"
     ]
   },
+  "OgelGames": {
+    "steam_id": null,
+    "aliases": [
+      "[CSC]OgelGames",
+      "[CSC] OgelGames"
+    ]
+  },
   "Ollie_May13": {
     "steam_id": "76561199536251255",
     "aliases": []
@@ -3226,6 +3239,10 @@
   },
   "voidbloom": {
     "steam_id": "76561198046050227",
+    "aliases": []
+  },
+  "volker0815": {
+    "steam_id": "76561198111292771",
     "aliases": []
   },
   "vortex": {
