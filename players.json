@@ -1816,6 +1816,7 @@
       "[GGG]Lkat",
       "[GGG]LKat",
       "[MMM]LKat",
+      "[WNTR]LKat",
       "Jake Replacement's Replacement"
     ]
   },
@@ -2047,7 +2048,8 @@
     "aliases": [
       "[Quac] microways",
       "[KBW] microways",
-      "[KBW]microways"
+      "[KBW]microways",
+      "[WNTR]microways"
     ]
   },
   "MikeReddy": {
@@ -2062,7 +2064,8 @@
     "steam_id": "76561199153054076",
     "aliases": [
       "[MMM]Milk Man",
-      "[MMM] Milk Man"
+      "[MMM] Milk Man",
+      "[WNTR]Milk Man"
     ]
   },
   "Miner_vdv": {
@@ -3210,7 +3213,8 @@
       "[MMM]Victor",
       "[EG]Victor",
       "[FPV]Victor",
-      "[RFV]Victor"
+      "[RFV]Victor",
+      "[WNTR]Victor"
     ]
   },
   "Vikjor": {
