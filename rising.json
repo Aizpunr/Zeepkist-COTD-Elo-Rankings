@@ -1,23 +1,23 @@
 {
-  "current_cup": 174,
-  "lookback_cup": 148,
-  "lookback_3m": 161,
+  "current_cup": 175,
+  "lookback_cup": 149,
+  "lookback_3m": 162,
   "lookback_cups": 26,
   "min_rating": 1600,
   "weighted": [
     {
       "name": "microways",
-      "rating_now": 1912.9,
-      "rating_then": 1656.6,
-      "pct": 15.5,
-      "pct_3m": 9.5
+      "rating_now": 1911.3,
+      "rating_then": 1675.1,
+      "pct": 14.1,
+      "pct_3m": 7.6
     },
     {
       "name": "Stick",
-      "rating_now": 1824.0,
-      "rating_then": 1623.9,
-      "pct": 12.3,
-      "pct_3m": 7.8
+      "rating_now": 1815.5,
+      "rating_then": 1612.4,
+      "pct": 12.6,
+      "pct_3m": 6.3
     },
     {
       "name": "LKat",
@@ -28,38 +28,31 @@
     },
     {
       "name": "Minkus",
-      "rating_now": 1749.0,
-      "rating_then": 1584.4,
-      "pct": 10.4,
-      "pct_3m": 3.9
+      "rating_now": 1766.3,
+      "rating_then": 1608.9,
+      "pct": 9.8,
+      "pct_3m": 4.7
     },
     {
       "name": "Northwind/Noweki",
-      "rating_now": 1782.6,
+      "rating_now": 1763.8,
       "rating_then": 1637.0,
-      "pct": 8.9,
-      "pct_3m": 2.5
+      "pct": 7.7,
+      "pct_3m": -0.2
     },
     {
       "name": "B_ES",
-      "rating_now": 1683.8,
+      "rating_now": 1701.9,
       "rating_then": 1591.9,
-      "pct": 5.8,
-      "pct_3m": 1.2
+      "pct": 6.9,
+      "pct_3m": 2.3
     },
     {
-      "name": "M\u03bc",
-      "rating_now": 1708.4,
-      "rating_then": 1647.4,
-      "pct": 3.7,
-      "pct_3m": -2.1
-    },
-    {
-      "name": "GuAlexItar",
-      "rating_now": 1690.8,
-      "rating_then": 1630.8,
-      "pct": 3.7,
-      "pct_3m": 1.3
+      "name": "brrryy",
+      "rating_now": 1699.2,
+      "rating_then": 1630.3,
+      "pct": 4.2,
+      "pct_3m": 1.5
     },
     {
       "name": "Shattersmith",
@@ -69,11 +62,11 @@
       "pct_3m": 3.6
     },
     {
-      "name": "Sterben",
-      "rating_now": 1941.2,
-      "rating_then": 1875.2,
-      "pct": 3.5,
-      "pct_3m": 0.8
+      "name": "M\u03bc",
+      "rating_now": 1708.4,
+      "rating_then": 1655.6,
+      "pct": 3.2,
+      "pct_3m": -1.7
     },
     {
       "name": "Redstony",
@@ -83,76 +76,83 @@
       "pct_3m": 2.2
     },
     {
-      "name": "brrryy",
-      "rating_now": 1679.2,
-      "rating_then": 1630.3,
-      "pct": 3.0,
-      "pct_3m": 0.1
-    },
-    {
-      "name": "Kernkob",
-      "rating_now": 2220.5,
-      "rating_then": 2166.8,
-      "pct": 2.5,
-      "pct_3m": 0.1
-    },
-    {
-      "name": "JakeAdjacent",
-      "rating_now": 1917.6,
-      "rating_then": 1870.8,
-      "pct": 2.5,
-      "pct_3m": 1.6
+      "name": "GuAlexItar",
+      "rating_now": 1681.7,
+      "rating_then": 1631.7,
+      "pct": 3.1,
+      "pct_3m": 0.7
     },
     {
       "name": "MALIYO",
       "rating_now": 1749.8,
-      "rating_then": 1710.7,
+      "rating_then": 1703.2,
+      "pct": 2.7,
+      "pct_3m": 0.6
+    },
+    {
+      "name": "ZOMAN",
+      "rating_now": 2152.1,
+      "rating_then": 2099.8,
+      "pct": 2.5,
+      "pct_3m": 2.6
+    },
+    {
+      "name": "Kernkob",
+      "rating_now": 2226.8,
+      "rating_then": 2175.3,
+      "pct": 2.4,
+      "pct_3m": 0.2
+    },
+    {
+      "name": "JakeAdjacent",
+      "rating_now": 1905.7,
+      "rating_then": 1861.6,
+      "pct": 2.4,
+      "pct_3m": 0.8
+    },
+    {
+      "name": "Sterben",
+      "rating_now": 1941.2,
+      "rating_then": 1897.3,
       "pct": 2.3,
-      "pct_3m": 1.5
+      "pct_3m": 0.8
+    },
+    {
+      "name": "Hi Im Yolo",
+      "rating_now": 1616.9,
+      "rating_then": 1588.5,
+      "pct": 1.8,
+      "pct_3m": 2.1
     },
     {
       "name": "Hydro",
       "rating_now": 2039.8,
-      "rating_then": 2008.1,
-      "pct": 1.6,
+      "rating_then": 2011.2,
+      "pct": 1.4,
       "pct_3m": 0.8
     },
     {
-      "name": "ZOMAN",
-      "rating_now": 2146.2,
-      "rating_then": 2114.9,
-      "pct": 1.5,
-      "pct_3m": 1.7
-    },
-    {
-      "name": "Hi Im Yolo",
-      "rating_now": 1615.9,
-      "rating_then": 1594.9,
-      "pct": 1.3,
-      "pct_3m": 2.0
-    },
-    {
-      "name": "Renergy",
-      "rating_now": 1700.1,
-      "rating_then": 1683.3,
+      "name": "Sandals",
+      "rating_now": 1949.0,
+      "rating_then": 1929.6,
       "pct": 1.0,
-      "pct_3m": 0.2
+      "pct_3m": -0.4
     }
   ],
   "weighted_pure": [
     {
       "name": "microways",
-      "rating_now": 1912.0,
-      "rating_then": 1655.9,
-      "pct": 15.5,
-      "pct_3m": 9.5
+      "rating_now": 1910.4,
+      "rating_then": 1674.4,
+      "pct": 14.1,
+      "pct_3m": 7.6
     },
     {
       "name": "Stick",
-      "rating_now": 1823.6,
-      "rating_then": 1624.1,
-      "pct": 12.3,
-      "pct_3m": 7.8
+      "rating_now": 1815.1,
+      "rating_then": 1612.6,
+      "pct": 12.6,
+      "pct_3m": 6.3
     },
     {
       "name": "LKat",
@@ -163,38 +163,31 @@
     },
     {
       "name": "Minkus",
-      "rating_now": 1748.4,
-      "rating_then": 1584.0,
-      "pct": 10.4,
-      "pct_3m": 3.9
+      "rating_now": 1765.7,
+      "rating_then": 1608.5,
+      "pct": 9.8,
+      "pct_3m": 4.7
     },
     {
       "name": "Northwind/Noweki",
-      "rating_now": 1782.4,
+      "rating_now": 1763.5,
       "rating_then": 1638.1,
-      "pct": 8.8,
-      "pct_3m": 2.4
+      "pct": 7.7,
+      "pct_3m": -0.3
     },
     {
       "name": "B_ES",
-      "rating_now": 1683.4,
+      "rating_now": 1701.4,
       "rating_then": 1591.6,
-      "pct": 5.8,
-      "pct_3m": 1.2
+      "pct": 6.9,
+      "pct_3m": 2.3
     },
     {
-      "name": "M\u03bc",
-      "rating_now": 1707.6,
-      "rating_then": 1646.6,
-      "pct": 3.7,
-      "pct_3m": -2.1
-    },
-    {
-      "name": "GuAlexItar",
-      "rating_now": 1689.5,
-      "rating_then": 1628.5,
-      "pct": 3.7,
-      "pct_3m": 1.3
+      "name": "brrryy",
+      "rating_now": 1698.5,
+      "rating_then": 1629.6,
+      "pct": 4.2,
+      "pct_3m": 1.5
     },
     {
       "name": "Shattersmith",
@@ -204,10 +197,17 @@
       "pct_3m": 3.6
     },
     {
-      "name": "Sterben",
-      "rating_now": 1941.9,
-      "rating_then": 1878.2,
-      "pct": 3.4,
+      "name": "M\u03bc",
+      "rating_now": 1707.6,
+      "rating_then": 1654.8,
+      "pct": 3.2,
+      "pct_3m": -1.7
+    },
+    {
+      "name": "GuAlexItar",
+      "rating_now": 1680.5,
+      "rating_then": 1629.4,
+      "pct": 3.1,
       "pct_3m": 0.8
     },
     {
@@ -218,83 +218,83 @@
       "pct_3m": 2.1
     },
     {
-      "name": "brrryy",
-      "rating_now": 1678.5,
-      "rating_then": 1629.6,
-      "pct": 3.0,
-      "pct_3m": 0.1
+      "name": "MALIYO",
+      "rating_now": 1749.1,
+      "rating_then": 1702.6,
+      "pct": 2.7,
+      "pct_3m": 0.6
     },
     {
       "name": "Kernkob",
-      "rating_now": 2216.0,
-      "rating_then": 2160.2,
-      "pct": 2.6,
+      "rating_now": 2222.4,
+      "rating_then": 2168.8,
+      "pct": 2.5,
       "pct_3m": 0.2
     },
     {
-      "name": "JakeAdjacent",
-      "rating_now": 1917.0,
-      "rating_then": 1871.3,
-      "pct": 2.4,
-      "pct_3m": 1.5
+      "name": "ZOMAN",
+      "rating_now": 2149.6,
+      "rating_then": 2096.9,
+      "pct": 2.5,
+      "pct_3m": 2.6
     },
     {
-      "name": "MALIYO",
-      "rating_now": 1749.1,
-      "rating_then": 1710.1,
+      "name": "JakeAdjacent",
+      "rating_now": 1905.1,
+      "rating_then": 1862.0,
       "pct": 2.3,
-      "pct_3m": 1.5
+      "pct_3m": 0.8
+    },
+    {
+      "name": "Sterben",
+      "rating_now": 1941.9,
+      "rating_then": 1900.0,
+      "pct": 2.2,
+      "pct_3m": 0.8
+    },
+    {
+      "name": "Hi Im Yolo",
+      "rating_now": 1616.0,
+      "rating_then": 1587.6,
+      "pct": 1.8,
+      "pct_3m": 2.1
     },
     {
       "name": "Hydro",
       "rating_now": 2037.5,
-      "rating_then": 2005.6,
-      "pct": 1.6,
+      "rating_then": 2008.7,
+      "pct": 1.4,
       "pct_3m": 0.8
     },
     {
-      "name": "ZOMAN",
-      "rating_now": 2143.7,
-      "rating_then": 2112.0,
-      "pct": 1.5,
-      "pct_3m": 1.7
-    },
-    {
-      "name": "Hi Im Yolo",
-      "rating_now": 1615.1,
-      "rating_then": 1594.0,
-      "pct": 1.3,
-      "pct_3m": 2.0
-    },
-    {
-      "name": "justMaki",
-      "rating_now": 2187.7,
-      "rating_then": 2164.8,
-      "pct": 1.1,
-      "pct_3m": 0.1
-    },
-    {
-      "name": "Renergy",
-      "rating_now": 1700.3,
-      "rating_then": 1683.8,
+      "name": "Sandals",
+      "rating_now": 1946.9,
+      "rating_then": 1927.1,
       "pct": 1.0,
-      "pct_3m": 0.2
+      "pct_3m": -0.4
     }
   ],
   "standard": [
     {
       "name": "microways",
-      "rating_now": 1760.5,
-      "rating_then": 1624.0,
-      "pct": 8.4,
-      "pct_3m": 4.7
+      "rating_now": 1764.7,
+      "rating_then": 1634.1,
+      "pct": 8.0,
+      "pct_3m": 4.3
     },
     {
       "name": "Minkus",
-      "rating_now": 1706.9,
-      "rating_then": 1580.5,
-      "pct": 8.0,
-      "pct_3m": 3.5
+      "rating_now": 1716.0,
+      "rating_then": 1592.9,
+      "pct": 7.7,
+      "pct_3m": 3.8
+    },
+    {
+      "name": "Stick",
+      "rating_now": 1725.9,
+      "rating_then": 1605.2,
+      "pct": 7.5,
+      "pct_3m": 4.0
     },
     {
       "name": "LKat",
@@ -304,80 +304,73 @@
       "pct_3m": 5.7
     },
     {
-      "name": "Stick",
-      "rating_now": 1728.1,
-      "rating_then": 1618.1,
-      "pct": 6.8,
-      "pct_3m": 4.8
+      "name": "B_ES",
+      "rating_now": 1650.3,
+      "rating_then": 1569.0,
+      "pct": 5.2,
+      "pct_3m": 1.6
     },
     {
       "name": "stindt",
       "rating_now": 1600.4,
       "rating_then": 1522.0,
       "pct": 5.2,
-      "pct_3m": 1.5
-    },
-    {
-      "name": "Sterben",
-      "rating_now": 1772.2,
-      "rating_then": 1689.2,
-      "pct": 4.9,
-      "pct_3m": 2.5
-    },
-    {
-      "name": "Northwind/Noweki",
-      "rating_now": 1688.3,
-      "rating_then": 1609.9,
-      "pct": 4.9,
-      "pct_3m": 1.6
-    },
-    {
-      "name": "B_ES",
-      "rating_now": 1640.3,
-      "rating_then": 1569.0,
-      "pct": 4.5,
-      "pct_3m": 1.0
+      "pct_3m": 1.3
     },
     {
       "name": "brrryy",
-      "rating_now": 1683.3,
+      "rating_now": 1692.5,
       "rating_then": 1614.0,
-      "pct": 4.3,
-      "pct_3m": 1.6
+      "pct": 4.9,
+      "pct_3m": 2.0
     },
     {
       "name": "Victor",
       "rating_now": 1600.2,
-      "rating_then": 1538.2,
-      "pct": 4.0,
-      "pct_3m": 2.8
+      "rating_then": 1530.4,
+      "pct": 4.6,
+      "pct_3m": 2.1
     },
     {
-      "name": "JakeAdjacent",
-      "rating_now": 1813.3,
-      "rating_then": 1760.7,
-      "pct": 3.0,
-      "pct_3m": 1.6
+      "name": "Sterben",
+      "rating_now": 1772.2,
+      "rating_then": 1700.4,
+      "pct": 4.2,
+      "pct_3m": 2.5
     },
     {
-      "name": "GuAlexItar",
-      "rating_now": 1717.1,
-      "rating_then": 1667.5,
-      "pct": 3.0,
-      "pct_3m": 1.4
+      "name": "Northwind/Noweki",
+      "rating_now": 1669.2,
+      "rating_then": 1609.9,
+      "pct": 3.7,
+      "pct_3m": -0.2
     },
     {
       "name": "MALIYO",
       "rating_now": 1707.0,
-      "rating_then": 1658.1,
-      "pct": 2.9,
-      "pct_3m": 1.8
+      "rating_then": 1654.8,
+      "pct": 3.2,
+      "pct_3m": 1.3
+    },
+    {
+      "name": "JakeAdjacent",
+      "rating_now": 1808.4,
+      "rating_then": 1758.3,
+      "pct": 2.8,
+      "pct_3m": 1.1
+    },
+    {
+      "name": "ZOMAN",
+      "rating_now": 1965.1,
+      "rating_then": 1913.5,
+      "pct": 2.7,
+      "pct_3m": 1.9
     },
     {
       "name": "Kernkob",
-      "rating_now": 2017.2,
-      "rating_then": 1967.0,
-      "pct": 2.6,
+      "rating_now": 2020.6,
+      "rating_then": 1971.2,
+      "pct": 2.5,
       "pct_3m": 0.8
     },
     {
@@ -388,11 +381,11 @@
       "pct_3m": 2.5
     },
     {
-      "name": "ZOMAN",
-      "rating_now": 1961.5,
-      "rating_then": 1918.1,
+      "name": "GuAlexItar",
+      "rating_now": 1709.1,
+      "rating_then": 1669.9,
       "pct": 2.3,
-      "pct_3m": 1.6
+      "pct_3m": 0.7
     },
     {
       "name": "Redstony",
@@ -404,67 +397,53 @@
     {
       "name": "M\u03bc",
       "rating_now": 1682.8,
-      "rating_then": 1653.5,
-      "pct": 1.8,
-      "pct_3m": -0.6
+      "rating_then": 1660.0,
+      "pct": 1.4,
+      "pct_3m": -0.5
+    },
+    {
+      "name": "Hi Im Yolo",
+      "rating_now": 1647.3,
+      "rating_then": 1628.0,
+      "pct": 1.2,
+      "pct_3m": 1.2
     },
     {
       "name": "justMaki",
       "rating_now": 1989.8,
-      "rating_then": 1965.6,
-      "pct": 1.2,
+      "rating_then": 1968.5,
+      "pct": 1.1,
       "pct_3m": 0.5
     },
     {
       "name": "Lexer",
-      "rating_now": 1926.2,
-      "rating_then": 1902.6,
-      "pct": 1.2,
+      "rating_now": 1925.1,
+      "rating_then": 1905.0,
+      "pct": 1.1,
       "pct_3m": 0.7
-    },
-    {
-      "name": "Hydro",
-      "rating_now": 1902.8,
-      "rating_then": 1881.5,
-      "pct": 1.1,
-      "pct_3m": 0.4
-    },
-    {
-      "name": "Renergy",
-      "rating_now": 1675.2,
-      "rating_then": 1656.9,
-      "pct": 1.1,
-      "pct_3m": 0.3
-    },
-    {
-      "name": "Hi Im Yolo",
-      "rating_now": 1644.5,
-      "rating_then": 1633.6,
-      "pct": 0.7,
-      "pct_3m": 1.1
-    },
-    {
-      "name": "Pants",
-      "rating_now": 1634.5,
-      "rating_then": 1655.8,
-      "pct": -1.3,
-      "pct_3m": 1.1
     }
   ],
   "standard_pure": [
     {
       "name": "microways",
-      "rating_now": 1760.2,
-      "rating_then": 1623.7,
-      "pct": 8.4,
-      "pct_3m": 4.7
+      "rating_now": 1764.3,
+      "rating_then": 1633.8,
+      "pct": 8.0,
+      "pct_3m": 4.3
     },
     {
       "name": "Minkus",
-      "rating_now": 1706.6,
-      "rating_then": 1580.3,
-      "pct": 8.0,
-      "pct_3m": 3.5
+      "rating_now": 1715.7,
+      "rating_then": 1592.7,
+      "pct": 7.7,
+      "pct_3m": 3.8
+    },
+    {
+      "name": "Stick",
+      "rating_now": 1726.4,
+      "rating_then": 1606.3,
+      "pct": 7.5,
+      "pct_3m": 4.0
     },
     {
       "name": "LKat",
@@ -474,80 +453,73 @@
       "pct_3m": 5.7
     },
     {
-      "name": "Stick",
-      "rating_now": 1728.5,
-      "rating_then": 1619.3,
-      "pct": 6.7,
-      "pct_3m": 4.7
+      "name": "B_ES",
+      "rating_now": 1650.2,
+      "rating_then": 1568.9,
+      "pct": 5.2,
+      "pct_3m": 1.6
     },
     {
       "name": "stindt",
       "rating_now": 1600.2,
       "rating_then": 1521.8,
       "pct": 5.2,
-      "pct_3m": 1.5
-    },
-    {
-      "name": "Sterben",
-      "rating_now": 1773.4,
-      "rating_then": 1691.4,
-      "pct": 4.8,
-      "pct_3m": 2.4
-    },
-    {
-      "name": "Northwind/Noweki",
-      "rating_now": 1690.0,
-      "rating_then": 1613.4,
-      "pct": 4.7,
-      "pct_3m": 1.5
-    },
-    {
-      "name": "B_ES",
-      "rating_now": 1640.2,
-      "rating_then": 1568.9,
-      "pct": 4.5,
-      "pct_3m": 1.0
+      "pct_3m": 1.3
     },
     {
       "name": "brrryy",
-      "rating_now": 1683.1,
+      "rating_now": 1692.2,
       "rating_then": 1613.8,
-      "pct": 4.3,
-      "pct_3m": 1.6
+      "pct": 4.9,
+      "pct_3m": 2.0
     },
     {
       "name": "Victor",
       "rating_now": 1600.1,
-      "rating_then": 1538.2,
-      "pct": 4.0,
-      "pct_3m": 2.8
+      "rating_then": 1530.3,
+      "pct": 4.6,
+      "pct_3m": 2.1
     },
     {
-      "name": "GuAlexItar",
-      "rating_now": 1716.1,
-      "rating_then": 1665.8,
-      "pct": 3.0,
-      "pct_3m": 1.4
+      "name": "Sterben",
+      "rating_now": 1773.4,
+      "rating_then": 1702.6,
+      "pct": 4.2,
+      "pct_3m": 2.4
+    },
+    {
+      "name": "Northwind/Noweki",
+      "rating_now": 1670.8,
+      "rating_then": 1613.4,
+      "pct": 3.6,
+      "pct_3m": -0.3
     },
     {
       "name": "MALIYO",
       "rating_now": 1706.7,
-      "rating_then": 1657.9,
-      "pct": 2.9,
-      "pct_3m": 1.8
+      "rating_then": 1654.6,
+      "pct": 3.1,
+      "pct_3m": 1.3
+    },
+    {
+      "name": "ZOMAN",
+      "rating_now": 1965.1,
+      "rating_then": 1914.0,
+      "pct": 2.7,
+      "pct_3m": 1.9
     },
     {
       "name": "JakeAdjacent",
-      "rating_now": 1815.3,
-      "rating_then": 1765.3,
-      "pct": 2.8,
-      "pct_3m": 1.5
+      "rating_now": 1810.4,
+      "rating_then": 1762.7,
+      "pct": 2.7,
+      "pct_3m": 1.0
     },
     {
       "name": "Kernkob",
-      "rating_now": 2011.3,
-      "rating_then": 1959.0,
-      "pct": 2.7,
+      "rating_now": 2014.8,
+      "rating_then": 1963.3,
+      "pct": 2.6,
       "pct_3m": 0.8
     },
     {
@@ -558,6 +530,13 @@
       "pct_3m": 2.5
     },
     {
+      "name": "GuAlexItar",
+      "rating_now": 1708.1,
+      "rating_then": 1668.2,
+      "pct": 2.4,
+      "pct_3m": 0.7
+    },
+    {
       "name": "Redstony",
       "rating_now": 1668.0,
       "rating_then": 1631.0,
@@ -565,60 +544,39 @@
       "pct_3m": 1.4
     },
     {
-      "name": "ZOMAN",
-      "rating_now": 1961.5,
-      "rating_then": 1918.6,
-      "pct": 2.2,
-      "pct_3m": 1.6
-    },
-    {
       "name": "M\u03bc",
       "rating_now": 1682.7,
-      "rating_then": 1653.9,
-      "pct": 1.7,
-      "pct_3m": -0.6
+      "rating_then": 1660.4,
+      "pct": 1.3,
+      "pct_3m": -0.5
     },
     {
       "name": "justMaki",
       "rating_now": 1970.6,
-      "rating_then": 1942.9,
-      "pct": 1.4,
+      "rating_then": 1946.3,
+      "pct": 1.2,
       "pct_3m": 0.6
     },
     {
-      "name": "Lexer",
-      "rating_now": 1924.2,
-      "rating_then": 1899.7,
-      "pct": 1.3,
-      "pct_3m": 0.7
+      "name": "Hi Im Yolo",
+      "rating_now": 1647.2,
+      "rating_then": 1628.1,
+      "pct": 1.2,
+      "pct_3m": 1.2
     },
     {
-      "name": "Renergy",
-      "rating_now": 1668.2,
-      "rating_then": 1649.1,
-      "pct": 1.2,
-      "pct_3m": 0.3
+      "name": "Lexer",
+      "rating_now": 1923.1,
+      "rating_then": 1902.2,
+      "pct": 1.1,
+      "pct_3m": 0.7
     },
     {
       "name": "Hydro",
       "rating_now": 1900.6,
-      "rating_then": 1879.1,
-      "pct": 1.1,
+      "rating_then": 1882.7,
+      "pct": 1.0,
       "pct_3m": 0.4
-    },
-    {
-      "name": "Hi Im Yolo",
-      "rating_now": 1644.4,
-      "rating_then": 1633.8,
-      "pct": 0.6,
-      "pct_3m": 1.1
-    },
-    {
-      "name": "Pants",
-      "rating_now": 1633.5,
-      "rating_then": 1654.5,
-      "pct": -1.3,
-      "pct_3m": 1.1
     }
   ]
 }

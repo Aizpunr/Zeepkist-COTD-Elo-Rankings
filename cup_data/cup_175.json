@@ -1,0 +1,259 @@
+{
+  "cup": "COTD 175",
+  "cup_num": 175,
+  "mapper": "[CSC]K410K3N",
+  "players": [
+    {
+      "pos": 1,
+      "name": "[WNTR]Kernkob",
+      "time": 44187,
+      "round": null
+    },
+    {
+      "pos": 2,
+      "name": "ZOMAN",
+      "time": 44339,
+      "round": 15
+    },
+    {
+      "pos": 3,
+      "name": "[WASH] Quickracer10",
+      "time": "DNF",
+      "round": 14
+    },
+    {
+      "pos": 4,
+      "name": "Minkus",
+      "time": 44785,
+      "round": 13
+    },
+    {
+      "pos": 5,
+      "name": "mrrryy",
+      "time": "DNF",
+      "round": 12
+    },
+    {
+      "pos": 6,
+      "name": "Brume",
+      "time": 44759,
+      "round": 11
+    },
+    {
+      "pos": 7,
+      "name": "[CTR] Sandals",
+      "time": 44962,
+      "round": 10
+    },
+    {
+      "pos": 8,
+      "name": "[WNTR]microways",
+      "time": 44984,
+      "round": 10
+    },
+    {
+      "pos": 9,
+      "name": "Lexer",
+      "time": 44905,
+      "round": 9
+    },
+    {
+      "pos": 10,
+      "name": "del gaming",
+      "time": "DNF",
+      "round": 9
+    },
+    {
+      "pos": 11,
+      "name": "MackCheesy",
+      "time": 45069,
+      "round": 8
+    },
+    {
+      "pos": 12,
+      "name": "Noxitu",
+      "time": 45247,
+      "round": 8
+    },
+    {
+      "pos": 13,
+      "name": "BB_Benji",
+      "time": 45228,
+      "round": 7
+    },
+    {
+      "pos": 14,
+      "name": "[SLOW]Zeus",
+      "time": 45926,
+      "round": 7
+    },
+    {
+      "pos": 15,
+      "name": "Hi Im Yolo",
+      "time": 45441,
+      "round": 6
+    },
+    {
+      "pos": 16,
+      "name": "[CSC]IronDragon111000",
+      "time": 45658,
+      "round": 6
+    },
+    {
+      "pos": 17,
+      "name": "[ZET]Stick",
+      "time": "DNF",
+      "round": 6
+    },
+    {
+      "pos": 17,
+      "name": "Jake",
+      "time": "DNF",
+      "round": 6
+    },
+    {
+      "pos": 19,
+      "name": "Six",
+      "time": 45648,
+      "round": 5
+    },
+    {
+      "pos": 20,
+      "name": "aizpun",
+      "time": 45901,
+      "round": 5
+    },
+    {
+      "pos": 21,
+      "name": "[CSC]Tommygaming",
+      "time": "DNF",
+      "round": 5
+    },
+    {
+      "pos": 21,
+      "name": "[ZET]Mr Croc",
+      "time": "DNF",
+      "round": 5
+    },
+    {
+      "pos": 23,
+      "name": "[PLM1]PulchritudinousPlum",
+      "time": 46270,
+      "round": 4
+    },
+    {
+      "pos": 24,
+      "name": "wokonbike",
+      "time": 46507,
+      "round": 4
+    },
+    {
+      "pos": 25,
+      "name": "[CTR]GuAlexItar",
+      "time": "DNF",
+      "round": 4
+    },
+    {
+      "pos": 25,
+      "name": "M4DSCOTSM4N",
+      "time": "DNF",
+      "round": 4
+    },
+    {
+      "pos": 27,
+      "name": "Matic_D",
+      "time": 46323,
+      "round": 3
+    },
+    {
+      "pos": 28,
+      "name": "[MIB]Joe Beidl",
+      "time": 46703,
+      "round": 3
+    },
+    {
+      "pos": 29,
+      "name": "[TTR]Heart",
+      "time": 46766,
+      "round": 3
+    },
+    {
+      "pos": 30,
+      "name": "[CSC] Shadynook",
+      "time": "DNF",
+      "round": 3
+    },
+    {
+      "pos": 30,
+      "name": "St Nicholas",
+      "time": "DNF",
+      "round": 3
+    },
+    {
+      "pos": 32,
+      "name": "Brick",
+      "time": 46484,
+      "round": 2
+    },
+    {
+      "pos": 33,
+      "name": "[bad]kkincaid97",
+      "time": 46763,
+      "round": 2
+    },
+    {
+      "pos": 34,
+      "name": "alpa",
+      "time": 46779,
+      "round": 2
+    },
+    {
+      "pos": 35,
+      "name": "perdant",
+      "time": 47002,
+      "round": 2
+    },
+    {
+      "pos": 36,
+      "name": "Tudge Boat",
+      "time": 47009,
+      "round": 2
+    },
+    {
+      "pos": 37,
+      "name": "Reamerad",
+      "time": "DNF",
+      "round": 2
+    },
+    {
+      "pos": 38,
+      "name": "Fly8oy",
+      "time": 48240,
+      "round": 1
+    },
+    {
+      "pos": 39,
+      "name": "SuperHeavy",
+      "time": 48307,
+      "round": 1
+    },
+    {
+      "pos": 40,
+      "name": "Noweki",
+      "time": "DNF",
+      "round": 1
+    },
+    {
+      "pos": 40,
+      "name": "timesprout",
+      "time": "DNF",
+      "round": 1
+    },
+    {
+      "pos": 40,
+      "name": "That Weird Guy",
+      "time": "DNF",
+      "round": 1
+    }
+  ]
+}

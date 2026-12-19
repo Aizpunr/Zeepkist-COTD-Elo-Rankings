@@ -429,7 +429,8 @@
     "aliases": [
       "Vael",
       "B_es",
-      "Sh4yde"
+      "Sh4yde",
+      "Brume"
     ]
   },
   "BaasBallas": {
@@ -545,7 +546,9 @@
   },
   "BrickEdwards": {
     "steam_id": "76561198748988602",
-    "aliases": []
+    "aliases": [
+      "Brick"
+    ]
   },
   "Bridaggs": {
     "steam_id": "76561198027023975",
@@ -1246,6 +1249,7 @@
       "[TTR]Heart-TGV",
       "[T7]Heart-TGV",
       "[T7]Heart",
+      "[TTR]Heart",
       "Heart"
     ]
   },
@@ -2508,7 +2512,9 @@
   },
   "PulchritudinousPlum": {
     "steam_id": "76561198714739796",
-    "aliases": []
+    "aliases": [
+      "[PLM1]PulchritudinousPlum"
+    ]
   },
   "Q74": {
     "steam_id": "76561199004968999",
