@@ -13,6 +13,7 @@ series build_streaks.py uses. Output: last_cup.json.
   active        streaks this cup extended, per cutline
 """
 import json, os, re, sys
+import opted_out
 sys.stdout.reconfigure(encoding='utf-8')
 
 base = os.path.dirname(os.path.abspath(__file__))
@@ -47,7 +48,8 @@ for c in prev:
         if n not in best_before or p['pos'] < best_before[n]:
             best_before[n] = p['pos']
 pbs = [{'name': n, 'pos': pos, 'prev_best': best_before[n], 'cups': cups_before[n] + 1}
-       for n, pos in pos_now.items() if n in best_before and pos < best_before[n]]
+       for n, pos in pos_now.items() if n in best_before and pos < best_before[n]
+       and not opted_out.is_out(n)]
 pbs.sort(key=lambda r: (r['pos'], r['name'].lower()))
 
 # ── streaks broken and extended ──

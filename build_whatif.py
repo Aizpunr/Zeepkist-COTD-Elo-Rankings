@@ -8,6 +8,7 @@ Outputs whatif.json for the whatif.html frontend.
 """
 import json, re, sys, os
 import results_store
+import opted_out
 from collections import defaultdict
 
 sys.stdout.reconfigure(encoding='utf-8')
@@ -300,6 +301,7 @@ def build_level_list(w_data, std_data, cups_list):
     for name in rat:
         has_pod = sum(pods_d[name]) > 0
         if gp_d[name] < 5 and not has_pod: continue
+        if opted_out.is_out(name): continue  # asked to be left out of rankings
         raw = round(rat[name], 1)
         act = dec(rat[name], name)
         avg = round(total_pos_d[name] / avg_cups_d[name], 1) if avg_cups_d[name] > 0 else 0

@@ -92,7 +92,8 @@ def main():
         w = E.compute_weighted_elo(cups, no_ghosts=True)
         st = E.compute_player_stats(cups, no_ghosts=True)
         lst = E.build_all_list(w, st, cups, min_cups=1, no_decay=True)
-        lst = [p for p in lst if p['c'] >= MIN_CUPS or (p['g'] + p['s'] + p['z']) > 0]
+        lst = [p for p in lst if not p.get('x')  # opted out of rankings
+               and (p['c'] >= MIN_CUPS or (p['g'] + p['s'] + p['z']) > 0)]
         nums = [E.cup_num(c['name']) for c in cups]
         cup_dates = sorted(dates[c['name']] for c in cups)
         changes = lead_changes(lst, nums)

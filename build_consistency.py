@@ -17,7 +17,7 @@ print(f"Appearance leader: {max_cups} cups → min threshold: {MIN_CUPS}")
 
 players = []
 for p in data['weighted']:
-    if p['c'] < MIN_CUPS:
+    if p['c'] < MIN_CUPS or p.get('x'):  # x = opted out of rankings
         continue
     positions = [h['p'] for h in p['h']]
     history = [{'c': h['c'], 'p': h['p']} for h in p['h']]

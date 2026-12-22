@@ -314,7 +314,7 @@ function selectTop10() {
 // Load data
 fetch('alldata.json').then(r => r.json()).then(data => {
   allData = data;
-  allPlayers = data[currentMode] || data.weighted || [];
+  allPlayers = (data[currentMode] || data.weighted || []).filter(p => !p.x);  // x = opted out of rankings
   initModeTabs();
   initToggles();
   render();
@@ -330,7 +330,7 @@ function initModeTabs() {
     btn.dataset.mode = key;
     btn.onclick = () => {
       currentMode = key;
-      allPlayers = allData[currentMode] || [];
+      allPlayers = (allData[currentMode] || []).filter(p => !p.x);
       const names = pool.map(p => p.n);
       pool = names.map(n => allPlayers.find(p => p.n === n)).filter(Boolean);
       weekBack = false;

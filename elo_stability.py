@@ -149,7 +149,10 @@ def find_stability(player_name):
 
 # ── Main computation ────────────────────────────────────────
 results = []
-qualifying = [n for n in all_names if stats[n]['recent'] >= MIN_CUPS]
+# Opted-out players stay in the field model above and get no row of their own.
+opted_out_names = {p['n'] for p in w_players if p.get('x')}
+qualifying = [n for n in all_names if stats[n]['recent'] >= MIN_CUPS
+              and n not in opted_out_names]
 
 print(f"\nComputing stability points for {len(qualifying)} players...")
 

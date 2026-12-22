@@ -1904,6 +1904,10 @@ function render() {
 
 // ── INIT ──
 const _v = '?v=' + Date.now();
+// Players who asked to be left out of the rankings carry x:1 in alldata.json.
+// They stay in the data (cup tables and everyone else's ratings need them)
+// and are dropped from every list this page ranks or searches.
+function shownPlayers(list) { return list.filter(p => !p.x).map(expandPlayer); }
 function expandPlayer(p) {
   return {
     name: p.n, rating: p.r, active: p.a, uncertainty: p.u || 0,
@@ -1924,10 +1928,10 @@ Promise.all([
   // Reusing existing globals (eloData / weightedData) so the rest of the JS doesn't change shape.
   // Guard: a half-written alldata.json (elo_engine without build_altrank) has no
   // 'standard' key — fall back to weighted instead of blanking the page (2026-06-02 incident).
-  eloData = (all.standard || all.weighted || []).map(expandPlayer);
-  weightedData = (all.trueskill || []).map(expandPlayer);
-  eloDataPure = all.standard_pure ? all.standard_pure.map(expandPlayer) : eloData;
-  weightedDataPure = all.trueskill_pure ? all.trueskill_pure.map(expandPlayer) : weightedData;
+  eloData = shownPlayers(all.standard || all.weighted || []);
+  weightedData = shownPlayers(all.trueskill || []);
+  eloDataPure = all.standard_pure ? shownPlayers(all.standard_pure) : eloData;
+  weightedDataPure = all.trueskill_pure ? shownPlayers(all.trueskill_pure) : weightedData;
   seasonData = null;
   snap = s;
   risingData = rising;

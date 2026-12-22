@@ -16,6 +16,7 @@ Reads rising.json (written by elo_engine.py) and appends:
 """
 import json, re, sys, os, math
 import results_store
+import opted_out
 from collections import defaultdict
 
 sys.stdout.reconfigure(encoding='utf-8')
@@ -466,6 +467,7 @@ def build_site_list(elo_data, cups_list, min_cups=5, no_decay=False):
     for name in rat:
         has_pod = sum(pods_d[name]) > 0
         if gp_d[name] < min_cups and not has_pod: continue
+        if opted_out.is_out(name): continue  # asked to be left out of rankings
         raw = round(rat[name], 1)
         act = dec(rat[name], name)
         peak = max(h['rating'] for h in hist[name]) if hist[name] else raw
@@ -561,6 +563,8 @@ def build_all_list(elo_data, cups_list, min_cups=1):
             'g': pods_d[name][0], 's': pods_d[name][1], 'z': pods_d[name][2],
             'p': round(pk, 1), 'h': h_list
         })
+        if opted_out.is_out(name):
+            entry['x'] = 1  # opted out: kept for the maths, hidden by the pages
         out.append(entry)
     out.sort(key=lambda p: p['a'], reverse=True)
     return out

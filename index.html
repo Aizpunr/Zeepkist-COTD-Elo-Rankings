@@ -1714,6 +1714,10 @@ function render() {
 
 // ── INIT ──
 const _v = '?v=' + Date.now();
+// Players who asked to be left out of the rankings carry x:1 in alldata.json.
+// They stay in the data (cup tables and everyone else's ratings need them)
+// and are dropped from every list this page ranks or searches.
+function shownPlayers(list) { return list.filter(p => !p.x).map(expandPlayer); }
 function expandPlayer(p) {
   return {
     name: p.n, rating: p.r, active: p.a, uncertainty: p.u || 0, cups: p.c, wins: p.w,
@@ -1731,13 +1735,13 @@ Promise.all([
   fetch('cup_links.json' + _v).then(r => r.json()).catch(() => null),
 ]).then(([all, s, rising, curse, cups, links]) => {
   cupLinks = links;
-  weightedData = all.weighted.map(expandPlayer);
-  eloData = all.standard ? all.standard.map(expandPlayer) : weightedData;
-  eloDataPure = all.standard_pure ? all.standard_pure.map(expandPlayer) : eloData;
-  weightedDataPure = all.weighted_pure ? all.weighted_pure.map(expandPlayer) : weightedData;
-  seasonData = all.season_2026 ? all.season_2026.map(expandPlayer) : null;
-  glicko2Data = all.glicko2 ? all.glicko2.map(expandPlayer) : weightedData;
-  glicko2DataPure = all.glicko2_pure ? all.glicko2_pure.map(expandPlayer) : glicko2Data;
+  weightedData = shownPlayers(all.weighted);
+  eloData = all.standard ? shownPlayers(all.standard) : weightedData;
+  eloDataPure = all.standard_pure ? shownPlayers(all.standard_pure) : eloData;
+  weightedDataPure = all.weighted_pure ? shownPlayers(all.weighted_pure) : weightedData;
+  seasonData = all.season_2026 ? shownPlayers(all.season_2026) : null;
+  glicko2Data = all.glicko2 ? shownPlayers(all.glicko2) : weightedData;
+  glicko2DataPure = all.glicko2_pure ? shownPlayers(all.glicko2_pure) : glicko2Data;
   snap = s;
   risingData = rising;
   curseData = curse ? curse.l : null;

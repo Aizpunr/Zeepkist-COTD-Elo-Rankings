@@ -4,6 +4,7 @@ Pre-cup ELO derived by walking cups.json in order.
 Upset = winner was not the highest-rated player entering the cup.
 """
 import json, os, sys
+import opted_out
 sys.stdout.reconfigure(encoding='utf-8')
 
 base = os.path.dirname(os.path.abspath(__file__))
@@ -93,6 +94,9 @@ for cup in cups:
 
 # Sort by deficit descending
 upsets.sort(key=lambda x: -x['deficit'])
+
+# A winner who opted out of the rankings gets no entry on this list.
+upsets = [u for u in upsets if not opted_out.is_out(u['winner'])]
 
 # Repeat killers (2+ upsets)
 from collections import Counter, defaultdict

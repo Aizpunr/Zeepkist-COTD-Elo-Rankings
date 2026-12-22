@@ -166,6 +166,12 @@ def main():
         out[str(cup)] = {'t': top10, 'h': fp, 'p': points}
         computed += 1
 
+    # Opted-out players stay in every window's field model and get no point
+    # of their own. Filtered here so cached windows are covered too.
+    hidden = {p['n'] for p in players if p.get('x')}
+    if hidden:
+        out = {c: dict(w, p={n: v for n, v in w['p'].items() if n not in hidden})
+               for c, w in out.items()}
     doc = {'through': cups[-1], 'window': LAST_N, 'min_cups': MIN_CUPS, 'cups': out}
     with open(OUT, 'w', encoding='utf-8', newline='\n') as f:
         json.dump(doc, f, separators=(',', ':'), ensure_ascii=False)

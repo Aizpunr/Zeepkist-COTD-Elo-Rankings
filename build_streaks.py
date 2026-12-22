@@ -7,6 +7,7 @@ the cutline breaks it; boundary ties count. Regular COTD cups only
 (Troll/Roulette excluded). Output: streaks.json, consumed by streaks.html.
 """
 import json, os, re, sys
+import opted_out
 sys.stdout.reconfigure(encoding='utf-8')
 
 base = os.path.dirname(os.path.abspath(__file__))
@@ -63,7 +64,8 @@ CUTLINES = [
     ('double', 'Double Elim', 12, 3),
 ]
 
-allnames = {p['name'] for c in reg for p in c['players']}
+allnames = {p['name'] for c in reg for p in c['players']
+            if not opted_out.is_out(p['name'])}  # opted out: no streak rows
 
 cards = []
 for key, label, cut, min_len in CUTLINES:

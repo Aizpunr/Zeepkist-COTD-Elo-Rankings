@@ -168,6 +168,7 @@ function getActiveData() {
   // Filter each player's history to only recent events
   const players = [];
   allPlayersRaw.forEach(p => {
+    if (p.x) return;  // opted out of rankings
     const hist = p.h.filter(h => recentCups.has(h.c));
     if (hist.length < 2) return;
     const stats = computeStats(hist);
