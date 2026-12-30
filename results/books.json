@@ -206,7 +206,7 @@
       {
         "name": "COTD Roulette",
         "max_row": 1000,
-        "max_column": 15
+        "max_column": 20
       }
     ]
   },

@@ -154,7 +154,7 @@ all_cups.append({'name': _t12['name'],
                  'players': [(int(pos), nm) for pos, nm in _t12['players']]})
 
 SPECIAL_CUP_ORDER = {
-    'COTD Roulette 1': 25.5, 'COTD Roulette 2': 65.5,
+    'COTD Roulette 1': 25.5, 'COTD Roulette 2': 65.5, 'COTD Roulette 3': 175.5,
     'Troll COTD 1': 15.5, 'Troll COTD 2': 26.5,
     'Troll COTD 3': 36.5, 'Troll COTD 4': 41.5,
     'Troll COTD 5': 44.5, 'Troll COTD 6': 48.5,

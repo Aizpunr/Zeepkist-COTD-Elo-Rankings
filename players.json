@@ -1327,7 +1327,9 @@
   },
   "Hunter": {
     "steam_id": "76561199194961353",
-    "aliases": []
+    "aliases": [
+      "[SLOW]Hunter"
+    ]
   },
   "Hydro": {
     "steam_id": "76561199027567424",
@@ -3300,7 +3302,10 @@
   },
   "VroomVroomer": {
     "steam_id": "76561199101994275",
-    "aliases": []
+    "aliases": [
+      "[SLOW] VroomVroomer",
+      "[SLOW]VroomVroomer"
+    ]
   },
   "Waaksaam": {
     "steam_id": "76561198122894680",

@@ -124,6 +124,7 @@ for r in rows[3:]:
 # ── 2. Add special cups manually ──
 map_index['COTD Roulette 1'] = {'map': 'All previous cup maps on shuffle (Cups #1-24)', 'mapper': ''}
 map_index['COTD Roulette 2'] = {'map': 'All previous cup maps on shuffle (Cups #1-65)', 'mapper': ''}
+map_index['COTD Roulette 3'] = {'map': 'Cup maps from 2026 on shuffle (Cups #126-175)', 'mapper': ''}
 map_index['Troll COTD 9']    = {'map': 'Cheese of the Week!', 'mapper': 'Lexer'}
 map_index['Troll COTD 12']   = {'map': 'COTD - Hangman', 'mapper': '[TOG]ioi8'}
 map_index['COTD 133']        = {'map': "Serpent's Lair", 'mapper': '[CTR]Rourie13'}
@@ -190,7 +191,7 @@ for cid in cups:
 
 # ── 4. Build ordered output using same sort as elo_engine.py ──
 SPECIAL_CUP_ORDER = {
-    'COTD Roulette 1': 25.5, 'COTD Roulette 2': 65.5,
+    'COTD Roulette 1': 25.5, 'COTD Roulette 2': 65.5, 'COTD Roulette 3': 175.5,
     'Troll COTD 1': 15.5, 'Troll COTD 2': 26.5, 'Troll COTD 3': 36.5,
     'Troll COTD 4': 41.5, 'Troll COTD 5': 44.5, 'Troll COTD 6': 48.5,
     'Troll COTD 7': 50.5, 'Troll COTD 8': 56.5, 'Troll COTW 9': 63.5,

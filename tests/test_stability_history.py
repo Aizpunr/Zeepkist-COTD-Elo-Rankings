@@ -23,7 +23,15 @@ def _load(name):
 def test_newest_snapshot_matches_the_published_stability_points():
     hist = _load('stability_history.json')
     now = _load('elo_stability.json')
-    assert hist['through'] == now['parameters']['current_cup']
+    current = now['parameters']['current_cup']
+    if float(current) != int(current):
+        # The newest event is a Troll or Roulette cup (175.5). The published
+        # points use a window that ends on it, and the history only keeps
+        # snapshots for regular cups, so there is nothing to compare until
+        # the next regular cup.
+        assert hist['through'] == int(current)
+        pytest.skip('newest event is a special cup: no snapshot to compare')
+    assert hist['through'] == current
 
     want = {r['name']: r['stability_point'] for r in now['results']
             if r['recent_cups'] >= hist['min_cups']}

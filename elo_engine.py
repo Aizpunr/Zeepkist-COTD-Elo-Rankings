@@ -108,6 +108,7 @@ TROLL12_JSON = 'troll12.json'
 SPECIAL_CUP_ORDER = {
     'COTD Roulette 1': 25.5,
     'COTD Roulette 2': 65.5,
+    'COTD Roulette 3': 175.5,
     'Troll COTD 1': 15.5,
     'Troll COTD 2': 26.5,
     'Troll COTD 3': 36.5,
@@ -220,7 +221,7 @@ CANONICAL = {
     'XpERt': ['[TBD]XpERt'],
     'Mμ': ['[CTR]Mμ', 'Mu'],
     'Kaiser64': ['[TEA]Kaiser64'],
-    'LKat': ['[GGG]Lkat','[GGG]LKat','[MMM]LKat'],
+    'LKat': ['[GGG]Lkat','[GGG]LKat','[MMM]LKat','[WNTR]LKat'],
     'void': ['[ZET]void','[poop]void','[bob]void','[popo]void','Void','//////void','[VOID[//////void','[gorp]//////void','[SWDN]//////void','timeless void','𝒱V𝑜o𝒾i𝒹d𝒱','[CWR]Void'],
     'Achmetha0626': ['[ERR]Achmetha0626'],
     'Ax1ss': ['[FaS] Ax1ss','[TOG] Ax1ss'],
@@ -317,6 +318,8 @@ CANONICAL = {
     'Mr Croc': ['[ZET] Mr Croc', '[ZET]Mr Croc'],
     'BrickEdwards': ['Brick'],
     'PulchritudinousPlum': ['[PLM1]PulchritudinousPlum'],
+    'Hunter': ['[SLOW]Hunter'],
+    'VroomVroomer': ['[SLOW] VroomVroomer', '[SLOW]VroomVroomer'],
     'Nico': ['[EEN] Nico', '[Dino] Rex'],
     'Valco': ['[BORK] Valco'],
 }

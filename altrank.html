@@ -519,7 +519,7 @@ const customColors = {
   "Lexer": "#22c55e",
   "Sandals": "#aa55ff",
   "GuAlexItar": "#f5c842",
-  "justMaki": "#dc2626", "Minkus": "#dc2626",
+  "justMaki": "#dc2626", "microways":"#ef4444", "Minkus": "#dc2626",
   "Kernkob": "#facc15",
   "Quickracer10": "#15803d",
   "Hydro": "#22d3ee",
@@ -1586,7 +1586,7 @@ function cupDisplayName(id) {
     .replace(/^Troll COTW (\d+)$/, 'Troll W$1')
     .replace(/^COTD Roulette (\d+)$/, 'Roulette $1');
 }
-const SPECIAL_CUP_NUM = {'COTD Roulette 1':25.5,'COTD Roulette 2':65.5,'Troll COTD 1':15.5,'Troll COTD 2':26.5,'Troll COTD 3':36.5,'Troll COTD 4':41.5,'Troll COTD 5':44.5,'Troll COTD 6':48.5,'Troll COTD 7':50.5,'Troll COTD 8':56.5,'Troll COTW 9':63.5,'Troll COTD 10':71.5,'Troll COTD 11':88.5};
+const SPECIAL_CUP_NUM = {'COTD Roulette 1':25.5,'COTD Roulette 2':65.5,'COTD Roulette 3':175.5,'Troll COTD 1':15.5,'Troll COTD 2':26.5,'Troll COTD 3':36.5,'Troll COTD 4':41.5,'Troll COTD 5':44.5,'Troll COTD 6':48.5,'Troll COTD 7':50.5,'Troll COTD 8':56.5,'Troll COTW 9':63.5,'Troll COTD 10':71.5,'Troll COTD 11':88.5};
 function cupNumFromId(id) {
   if (SPECIAL_CUP_NUM[id] !== undefined) return SPECIAL_CUP_NUM[id];
   const m = id.match(/(\d+)/); return m ? parseInt(m[1]) : 0;
