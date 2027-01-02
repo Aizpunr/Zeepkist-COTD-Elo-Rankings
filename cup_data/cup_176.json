@@ -1,0 +1,289 @@
+{
+  "cup": "COTD 176",
+  "cup_num": 176,
+  "mapper": "[MMM]Victor",
+  "players": [
+    {
+      "pos": 1,
+      "name": "Lexer",
+      "time": 42726,
+      "round": null
+    },
+    {
+      "pos": 2,
+      "name": "justMaki",
+      "time": 42753,
+      "round": 15
+    },
+    {
+      "pos": 3,
+      "name": "Sandals",
+      "time": 43054,
+      "round": 14
+    },
+    {
+      "pos": 4,
+      "name": "Jake",
+      "time": 43024,
+      "round": 13
+    },
+    {
+      "pos": 5,
+      "name": "Hydro",
+      "time": 43060,
+      "round": 12
+    },
+    {
+      "pos": 6,
+      "name": "[ZET]Stick",
+      "time": 43220,
+      "round": 11
+    },
+    {
+      "pos": 7,
+      "name": "Minkus",
+      "time": 43080,
+      "round": 10
+    },
+    {
+      "pos": 8,
+      "name": "ZOMAN",
+      "time": 43139,
+      "round": 10
+    },
+    {
+      "pos": 9,
+      "name": "[KBW]Kernkob",
+      "time": 43162,
+      "round": 9
+    },
+    {
+      "pos": 10,
+      "name": "Reverie Shattersmith",
+      "time": "DNF",
+      "round": 9
+    },
+    {
+      "pos": 11,
+      "name": "[WASH] Quickracer10",
+      "time": 43443,
+      "round": 8
+    },
+    {
+      "pos": 12,
+      "name": "[KBW]microways",
+      "time": "DNF",
+      "round": 8
+    },
+    {
+      "pos": 13,
+      "name": "agix",
+      "time": 43522,
+      "round": 7
+    },
+    {
+      "pos": 14,
+      "name": "[CSC] variableferret",
+      "time": 43526,
+      "round": 7
+    },
+    {
+      "pos": 15,
+      "name": "Noweki",
+      "time": 43743,
+      "round": 7
+    },
+    {
+      "pos": 16,
+      "name": "stindt",
+      "time": "DNF",
+      "round": 7
+    },
+    {
+      "pos": 17,
+      "name": "Noxitu",
+      "time": 43940,
+      "round": 6
+    },
+    {
+      "pos": 18,
+      "name": "Six",
+      "time": 46053,
+      "round": 6
+    },
+    {
+      "pos": 19,
+      "name": "[CSC] PlusMicron",
+      "time": "DNF",
+      "round": 6
+    },
+    {
+      "pos": 19,
+      "name": "brree",
+      "time": "DNF",
+      "round": 6
+    },
+    {
+      "pos": 21,
+      "name": "[FPV]PandaMane",
+      "time": 43914,
+      "round": 5
+    },
+    {
+      "pos": 22,
+      "name": "GuAlexItar",
+      "time": 43918,
+      "round": 5
+    },
+    {
+      "pos": 23,
+      "name": "MAGS3",
+      "time": 44633,
+      "round": 5
+    },
+    {
+      "pos": 24,
+      "name": "[CSC]IronDragon111000",
+      "time": 44638,
+      "round": 5
+    },
+    {
+      "pos": 25,
+      "name": "Matic_D",
+      "time": 44872,
+      "round": 4
+    },
+    {
+      "pos": 26,
+      "name": "Brick",
+      "time": 44917,
+      "round": 4
+    },
+    {
+      "pos": 27,
+      "name": "[MMM]Kreeeeee",
+      "time": "DNF",
+      "round": 4
+    },
+    {
+      "pos": 27,
+      "name": "[ZET]Mr Croc",
+      "time": "DNF",
+      "round": 4
+    },
+    {
+      "pos": 29,
+      "name": "Tudge Boat",
+      "time": 45344,
+      "round": 3
+    },
+    {
+      "pos": 30,
+      "name": "SuperHeavy",
+      "time": 45616,
+      "round": 3
+    },
+    {
+      "pos": 31,
+      "name": "Kiprosa",
+      "time": 45751,
+      "round": 3
+    },
+    {
+      "pos": 32,
+      "name": "[CSC]Tommygaming",
+      "time": "DNF",
+      "round": 3
+    },
+    {
+      "pos": 32,
+      "name": "[CSC] redal",
+      "time": "DNF",
+      "round": 3
+    },
+    {
+      "pos": 32,
+      "name": "gilgool",
+      "time": "DNF",
+      "round": 3
+    },
+    {
+      "pos": 35,
+      "name": "That Weird Guy",
+      "time": 46040,
+      "round": 2
+    },
+    {
+      "pos": 36,
+      "name": "[bad]kkincaid97",
+      "time": 46309,
+      "round": 2
+    },
+    {
+      "pos": 37,
+      "name": "timesprout",
+      "time": 47288,
+      "round": 2
+    },
+    {
+      "pos": 38,
+      "name": "Fly8oy",
+      "time": 47447,
+      "round": 2
+    },
+    {
+      "pos": 39,
+      "name": "ElectricCaveman",
+      "time": 47742,
+      "round": 2
+    },
+    {
+      "pos": 40,
+      "name": "DeiRex",
+      "time": "DNF",
+      "round": 2
+    },
+    {
+      "pos": 41,
+      "name": "[CSC]K410K3N",
+      "time": "DNF",
+      "round": 1
+    },
+    {
+      "pos": 41,
+      "name": "[KURK] lil_zwimpie",
+      "time": "DNF",
+      "round": 1
+    },
+    {
+      "pos": 41,
+      "name": "Lemon",
+      "time": "DNF",
+      "round": 1
+    },
+    {
+      "pos": 41,
+      "name": "Squarefish",
+      "time": "DNF",
+      "round": 1
+    },
+    {
+      "pos": 41,
+      "name": "[TTR]DragonShadow84290",
+      "time": "DNF",
+      "round": 1
+    },
+    {
+      "pos": 41,
+      "name": "[fn]Form",
+      "time": "DNF",
+      "round": 1
+    },
+    {
+      "pos": 41,
+      "name": "[bwaa] Cookie!",
+      "time": "DNF",
+      "round": 1
+    }
+  ]
+}

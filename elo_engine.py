@@ -319,6 +319,7 @@ CANONICAL = {
     'BrickEdwards': ['Brick'],
     'PulchritudinousPlum': ['[PLM1]PulchritudinousPlum'],
     'Hunter': ['[SLOW]Hunter'],
+    'Kreeeeee': ['[GGG] Kreeeeee', '[MMM]Kreeeeee'],
     'VroomVroomer': ['[SLOW] VroomVroomer', '[SLOW]VroomVroomer'],
     'Nico': ['[EEN] Nico', '[Dino] Rex'],
     'Valco': ['[BORK] Valco'],

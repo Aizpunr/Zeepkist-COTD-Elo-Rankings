@@ -103,10 +103,6 @@
     "steam_id": "76561197970453665",
     "aliases": []
   },
-  "[GGG] Kreeeeee": {
-    "steam_id": "76561198348911001",
-    "aliases": []
-  },
   "[GGG]Blacknight75_YT": {
     "steam_id": "76561199569017664",
     "aliases": []
@@ -1691,6 +1687,13 @@
   "koz": {
     "steam_id": "76561198096236961",
     "aliases": []
+  },
+  "Kreeeeee": {
+    "steam_id": "76561198348911001",
+    "aliases": [
+      "[GGG] Kreeeeee",
+      "[MMM]Kreeeeee"
+    ]
   },
   "krisu": {
     "steam_id": "76561198042873074",
