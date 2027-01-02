@@ -1,7 +1,7 @@
 """
 build_former_years.py - the race of every closed year.
 
-Runs the same computation as the main page's "2026 Race" (weighted ELO from
+Runs the same computation as the main page's yearly race (weighted ELO from
 1500, no decay, regular cups only) over each past calendar year on its own and
 writes former_years.json for former_years.html.
 
@@ -20,12 +20,15 @@ def _p(f): return os.path.join(base, f)
 MIN_CUPS = 4  # main page race filter: 4+ cups or any podium
 
 
-def group_cups_by_year(pure_cups, dates, cup_num):
+def group_cups_by_year(pure_cups, dates, cup_num, season_year=None):
     """Return ({year: [cups in cup order]}, current_year).
 
     dates maps cup id ('COTD 12') to 'YYYY-MM-DD'. Cups without a date are
     skipped. current_year is the year of the newest dated cup and is not in
-    the returned dict.
+    the returned dict. season_year is the year of the race on the main page
+    (elo_engine.SEASON): once it is ahead of the newest cup, in the days
+    between the last cup of December and the first of January, the year that
+    just ended is closed too.
     """
     by_year = defaultdict(list)
     newest = None
@@ -40,6 +43,8 @@ def group_cups_by_year(pure_cups, dates, cup_num):
     if newest is None:
         return {}, None
     current = int(newest[0][:4])
+    if season_year is not None and season_year > current:
+        current = season_year
     closed = {y: sorted(c, key=lambda cup: cup_num(cup['name']))
               for y, c in by_year.items() if y < current}
     return closed, current
@@ -79,7 +84,8 @@ def main():
     names = {n for cup in all_cups for _, n in cup['players']}
     E.apply_aliases(all_cups, E.build_name_map(names))
 
-    years, current = group_cups_by_year(pure_cups, dates, E.cup_num)
+    years, current = group_cups_by_year(pure_cups, dates, E.cup_num,
+                                        season_year=E.SEASON['year'])
     if not years:
         print('former years: no closed year found, nothing written')
         return
@@ -89,7 +95,9 @@ def main():
         cups = years[y]
         # no_ghosts, as the main page's race: a shared account's result is
         # credited to the real player only (clycl's COTD 93 win is Kernkob's)
-        w = E.compute_weighted_elo(cups, no_ghosts=True)
+        # own_prov: each year keeps the rule its race was run with
+        w = E.compute_weighted_elo(cups, no_ghosts=True,
+                                   own_prov=E.season_own_prov(y))
         st = E.compute_player_stats(cups, no_ghosts=True)
         lst = E.build_all_list(w, st, cups, min_cups=1, no_decay=True)
         lst = [p for p in lst if not p.get('x')  # opted out of rankings

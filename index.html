@@ -460,7 +460,7 @@
 
 <script>
 // ── DATA ──
-let eloData, weightedData, eloDataPure, weightedDataPure, seasonData = null, glicko2Data = null, glicko2DataPure = null, snap = null, risingData = null, curseData = null, allData = null, cupsData = null, cupLinks = null;
+let eloData, weightedData, eloDataPure, weightedDataPure, seasonData = null, seasonMeta = { year: null, first_cup: Infinity, min_cups: 4 }, formerYears = null, glicko2Data = null, glicko2DataPure = null, snap = null, risingData = null, curseData = null, allData = null, cupsData = null, cupLinks = null;
 let globalCupMax = 133;
 
 // ── THEME ──
@@ -560,7 +560,7 @@ function getActiveData() {
 //   1. 10+ cups, OR
 //   2. 1+ lifetime podium, OR
 //   3. 4+ cups with at least one in the last 20 events (active recent player)
-// Season/Race mode: 4+ cups OR any lifetime podium.
+// Season/Race mode: seasonMeta.min_cups cups OR any podium (set in elo_engine.SEASON).
 function computeLast20Cups(dataset) {
   const cs = new Set();
   for (const p of dataset) for (const h of (p.history || [])) cs.add(h.c);
@@ -570,7 +570,7 @@ function hasPodium(p) {
   return (p.podiums.gold + p.podiums.silver + p.podiums.bronze) > 0;
 }
 function isQualified(p, last20) {
-  if (eloMode === "season") return p.cups >= 4 || hasPodium(p);
+  if (eloMode === "season") return p.cups >= seasonMeta.min_cups || hasPodium(p);
   if (p.cups >= 10) return true;
   if (hasPodium(p)) return true;
   return p.cups >= 4 && (p.history || []).some(h => last20.has(h.c));
@@ -580,7 +580,7 @@ function isQualified(p, last20) {
 
 // ── MIN CUPS SLIDER ──
 // ── ELO MODE TABS ──
-const modeOpts = [["weighted","ELO Ranking"],["glicko2","Skill Ranking"],["season","2026 Race"]];
+const modeOpts = [["weighted","ELO Ranking"],["glicko2","Skill Ranking"],["season","Race"]];  // the year is filled in from the data at load
 const modeTabsEl = document.getElementById("eloModeTabs");
 modeOpts.forEach(([k,l]) => {
   const btn = document.createElement("button");
@@ -734,7 +734,7 @@ function drawChart(player, panel) {
           const last20 = computeLast20Cups(getActiveData());
           if (isQualified(player, last20)) return '';
           if (eloMode === "season") {
-            const need = 4 - player.cups;
+            const need = seasonMeta.min_cups - player.cups;
             return need > 0 ? `<br><span style="font-size:10px;color:var(--accent);font-family:var(--mono)">Play ${need} more cup${need !== 1 ? 's' : ''} to get ranked, or get a podium</span>` : '';
           }
           const need10 = 10 - player.cups;
@@ -1337,12 +1337,31 @@ function clearCompare() {
 }
 
 // ── TABLE RENDERING ──
+// ' (Jan 2, 2027)' from the date of the race's first cup, '' until that cup exists.
+function seasonStartDate() {
+  const first = cupsData && cupsData.find(c => c.id === 'COTD ' + seasonMeta.first_cup);
+  if (!first || !first.date) return '';
+  const [y, m, d] = first.date.split('-').map(Number);
+  const mon = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m - 1];
+  return ` (${mon} ${d}, ${y})`;
+}
+// The race a cup belongs to: the current year's (alldata 'season') or a closed
+// year's (former_years.json). Returns the compact player list, or null.
+function raceListForCup(cupNum) {
+  if (allData && allData.season && cupNum >= seasonMeta.first_cup) return allData.season;
+  if (formerYears && Number.isInteger(cupNum)) {
+    for (const y of Object.values(formerYears.years || {})) {
+      if (cupNum >= y.first_cup && cupNum <= y.last_cup) return y.players;
+    }
+  }
+  return null;
+}
 function leaderboardInfoBtn() {
   if (eloMode === "season") {
     return `<span class="info-tip-wrap"><button class="info-btn" onclick="event.stopPropagation()" style="pointer-events:auto;margin-left:4px">ℹ</button>`
-      + `<div class="info-tip"><div class="st-head">2026 Race</div>`
-      + `Fresh ELO from <code>1500</code> starting COTD 126 (Jan 3, 2026).<br><br>`
-      + `Same system as ELO but only 2026 cups count. Everyone starts equal.<br><br>`
+      + `<div class="info-tip"><div class="st-head">${seasonMeta.year} Race</div>`
+      + `Fresh ELO from <code>1500</code> starting COTD ${seasonMeta.first_cup}${seasonStartDate()}.<br><br>`
+      + `Same system as ELO but only ${seasonMeta.year} cups count. Everyone starts equal.<br><br>`
       + `Past seasons: <a href="former_years.html" style="color:var(--accent)">Former Years</a></div></span>`;
   }
   if (eloMode === "weighted") {
@@ -1519,7 +1538,8 @@ function renderCups() {
       panel.style.cssText = "background:var(--surface);border-bottom:1px solid var(--border);padding:10px 14px 14px;";
 
       const cupNum = cupNumFromId(cup.id); /* special cups have fractional history nums (e.g. Troll COTD 11 = 88.5) — parseInt matched the wrong cup */
-      const hasSeason = allData && allData.season_2026;
+      const raceList = raceListForCup(cupNum);
+      const hasSeason = !!raceList;
       const detailCols = hasSeason ? '36px 1fr 120px 120px' : '36px 1fr 120px';
 
       let d = `<div style="display:grid;grid-template-columns:${detailCols};font-family:var(--mono);font-size:9px;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.5px;padding:0 0 6px;margin-bottom:4px;border-bottom:1px solid var(--row-border)">
@@ -1546,7 +1566,7 @@ function renderCups() {
         // Season ELO
         let seasonCell = '';
         if (hasSeason) {
-          const sp = allData.season_2026.find(x => x.n === p.name);
+          const sp = raceList.find(x => x.n === p.name);
           if (sp && sp.h) {
             const idx = sp.h.findIndex(e => e.c === cupNum);
             if (idx >= 0) {
@@ -1709,6 +1729,11 @@ function render() {
     </div>`;
   });
 
+  if (eloMode === "season" && !(seasonData && seasonData.length)) {
+    html = `<div style="padding:24px;color:var(--text-muted);font-family:var(--mono);font-size:12px">`
+      + `The ${seasonMeta.year} race starts with COTD ${seasonMeta.first_cup}. Everyone starts at 1500. `
+      + `Last year's race is in <a href="former_years.html" style="color:var(--accent)">Former Years</a>.</div>`;
+  }
   body.innerHTML = html;
   attachRowHandlers(body);
 }
@@ -1734,13 +1759,18 @@ Promise.all([
   fetch('lexercurse.json' + _v).then(r => r.json()).catch(() => null),
   fetch('cups.json' + _v).then(r => r.json()).catch(() => null),
   fetch('cup_links.json' + _v).then(r => r.json()).catch(() => null),
-]).then(([all, s, rising, curse, cups, links]) => {
+  fetch('former_years.json' + _v).then(r => r.json()).catch(() => null),
+]).then(([all, s, rising, curse, cups, links, former]) => {
+  formerYears = former;
   cupLinks = links;
   weightedData = shownPlayers(all.weighted);
   eloData = all.standard ? shownPlayers(all.standard) : weightedData;
   eloDataPure = all.standard_pure ? shownPlayers(all.standard_pure) : eloData;
   weightedDataPure = all.weighted_pure ? shownPlayers(all.weighted_pure) : weightedData;
-  seasonData = all.season_2026 ? shownPlayers(all.season_2026) : null;
+  seasonData = all.season ? shownPlayers(all.season) : null;
+  if (all.season_meta) seasonMeta = all.season_meta;
+  const raceTab = modeTabsEl.querySelector('.tab[data-key="season"]');
+  if (raceTab && seasonMeta.year) raceTab.textContent = seasonMeta.year + ' Race';
   glicko2Data = all.glicko2 ? shownPlayers(all.glicko2) : weightedData;
   glicko2DataPure = all.glicko2_pure ? shownPlayers(all.glicko2_pure) : glicko2Data;
   snap = s;

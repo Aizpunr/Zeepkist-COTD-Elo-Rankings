@@ -454,7 +454,7 @@
 
 <script>
 // ── DATA ──
-let eloData, weightedData, eloDataPure, weightedDataPure, seasonData = null, snap = null, risingData = null, curseData = null, allData = null, cupsData = null, cupDates = null, rollingData = null, rollingMonths = 6, rollingMeta = null;
+let eloData, weightedData, eloDataPure, weightedDataPure, seasonData = null, seasonMeta = { year: null, first_cup: Infinity, min_cups: 4 }, formerYears = null, snap = null, risingData = null, curseData = null, allData = null, cupsData = null, cupDates = null, rollingData = null, rollingMonths = 6, rollingMeta = null;
 let globalCupMax = 133;
 
 // ── THEME ──
@@ -725,6 +725,17 @@ function computeLast20Cups(dataset) {
 }
 function hasPodium(p) {
   return (p.podiums.gold + p.podiums.silver + p.podiums.bronze) > 0;
+}
+// The race a cup belongs to: the current year's (alldata 'season') or a closed
+// year's (former_years.json). Returns the compact player list, or null.
+function raceListForCup(cupNum) {
+  if (allData && allData.season && cupNum >= seasonMeta.first_cup) return allData.season;
+  if (formerYears && Number.isInteger(cupNum)) {
+    for (const y of Object.values(formerYears.years || {})) {
+      if (cupNum >= y.first_cup && cupNum <= y.last_cup) return y.players;
+    }
+  }
+  return null;
 }
 function isQualified(p, last20) {
   if (p.cups >= 10) return true;
@@ -1694,7 +1705,8 @@ function renderCups() {
       panel.style.cssText = "background:var(--surface);border-bottom:1px solid var(--border);padding:10px 14px 14px;";
 
       const cupNum = cupNumFromId(cup.id); /* special cups have fractional history nums (e.g. Troll COTD 11 = 88.5) — parseInt matched the wrong cup */
-      const hasSeason = allData && allData.season_2026;
+      const raceList = raceListForCup(cupNum);
+      const hasSeason = !!raceList;
       const detailCols = hasSeason ? '36px 1fr 120px 120px' : '36px 1fr 120px';
 
       let d = `<div style="display:grid;grid-template-columns:${detailCols};font-family:var(--mono);font-size:9px;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.5px;padding:0 0 6px;margin-bottom:4px;border-bottom:1px solid var(--row-border)">
@@ -1721,7 +1733,7 @@ function renderCups() {
         // Season ELO
         let seasonCell = '';
         if (hasSeason) {
-          const sp = allData.season_2026.find(x => x.n === p.name);
+          const sp = raceList.find(x => x.n === p.name);
           if (sp && sp.h) {
             const idx = sp.h.findIndex(e => e.c === cupNum);
             if (idx >= 0) {
@@ -1924,7 +1936,10 @@ Promise.all([
   fetch('rising.json' + _v).then(r => r.json()).catch(() => null),
   fetch('lexercurse.json' + _v).then(r => r.json()).catch(() => null),
   fetch('cups.json' + _v).then(r => r.json()).catch(() => null),
-]).then(([all, s, rising, curse, cups]) => {
+  fetch('former_years.json' + _v).then(r => r.json()).catch(() => null),
+]).then(([all, s, rising, curse, cups, former]) => {
+  formerYears = former;
+  if (all.season_meta) seasonMeta = all.season_meta;
   // Default tab: Standard ELO. Second tab: TrueSkill.
   // Reusing existing globals (eloData / weightedData) so the rest of the JS doesn't change shape.
   // Guard: a half-written alldata.json (elo_engine without build_altrank) has no

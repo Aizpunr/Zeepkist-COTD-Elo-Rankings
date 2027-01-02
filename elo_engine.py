@@ -499,7 +499,14 @@ def compute_player_stats(cups, no_ghosts=False):
     return {'gp': gp, 'wins': wins, 'pods': pods, 'best': best,
             'total_pos': total_pos, 'avg_cups': avg_cups}
 
-def compute_weighted_elo(cups, pct_fn=None, no_ghosts=False):
+def compute_weighted_elo(cups, pct_fn=None, no_ghosts=False, own_prov=False):
+    """own_prov: who gets the provisional x1.5. False (all-time lists and every
+    race up to 2026) boosts both sides of a pair while the pair's WINNER is in
+    the first PROV_CUPS cups, so a settled player loses x1.5 to a newcomer and
+    wins only x1 against one. True (the race from 2027 on) boosts each player's
+    own change while that player is provisional, whoever the opponent is.
+    The two rules give the same numbers until someone has PROV_CUPS cups.
+    """
     if pct_fn is None: pct_fn = pct_mult
     w_ratings = defaultdict(lambda: STARTING)
     w_gp = defaultdict(int); w_history = defaultdict(list)
@@ -528,7 +535,7 @@ def compute_weighted_elo(cups, pct_fn=None, no_ghosts=False):
                 win_name = ni if pi <= pj else nj
                 pair_quality = (w_ratings[ni] + w_ratings[nj]) / (2 * avg_field)
                 k = K_BASE / (n - 1) * pct_fn(win_pos, n) * pair_quality
-                if w_gp[win_name] < PROV_CUPS: k *= PROV_MULT
+                if w_gp[ni if own_prov else win_name] < PROV_CUPS: k *= PROV_MULT
                 w_cup_deltas[ni] += k * (s - e)
         for pos, name in players:
             w_ratings[name] += w_cup_deltas[name]
@@ -762,8 +769,24 @@ def build_site_list(elo_data, stat_data, cups_list, min_cups=5, no_decay=False):
     out.sort(key=lambda p: p['active'], reverse=True)
     return out[:150]
 
-# --- Season 2026 ---
-SEASON_2026_START = 126  # COTD 126 = Jan 3, 2026
+# --- The current year's race ---
+# Bump 'year' and 'first_cup' once a year, before the first cup of January is
+# processed. The tab label, the info text, the qualifying rule on the pages,
+# the snapshot and Former Years all read these values.
+SEASON = {
+    'year': 2027,
+    'first_cup': 176,   # first regular cup of the year
+    'min_cups': 1,      # cups needed to show on the race table (a podium always shows)
+}
+SEASON_OWN_PROV_FROM = 2027  # races from this year on use own_prov (see compute_weighted_elo)
+
+def season_own_prov(year):
+    return year >= SEASON_OWN_PROV_FROM
+
+def season_meta(season_cups):
+    """What the pages need to know about the current race (alldata 'season_meta')."""
+    return {'year': SEASON['year'], 'first_cup': SEASON['first_cup'],
+            'min_cups': SEASON['min_cups'], 'n_cups': len(season_cups)}
 
 # --- alldata.json (all players, compact keys, with history) ---
 # Glicko-2 entries include a 'u' (uncertainty / RD) field; weighted/season do not.
@@ -892,8 +915,8 @@ def main():
     apply_aliases(all_cups, name_map)
     report_unresolved(all_cups)
 
-    season_cups = [c for c in pure_cups if cup_num(c['name']) >= SEASON_2026_START]
-    print(f"\n2026 season cups: {len(season_cups)} (COTD {SEASON_2026_START}+)")
+    season_cups = [c for c in pure_cups if cup_num(c['name']) >= SEASON['first_cup']]
+    print(f"\n{SEASON['year']} season cups: {len(season_cups)} (COTD {SEASON['first_cup']}+)")
 
     # --- Compute all variants ---
     # Standard ELO computation lives in build_altrank.py now (it's an alt-rank
@@ -911,9 +934,10 @@ def main():
     w_pure = compute_weighted_elo(pure_cups)
     print("Computing Glicko-2 (pure cups)...")
     g2_pure = compute_glicko2(pure_cups)
-    print("Computing 2026 season ELO...")
+    print(f"Computing {SEASON['year']} season ELO...")
     season_stats = compute_player_stats(season_cups, no_ghosts=True)
-    season_w = compute_weighted_elo(season_cups, no_ghosts=True)
+    season_w = compute_weighted_elo(season_cups, no_ghosts=True,
+                                    own_prov=season_own_prov(SEASON['year']))
 
     # --- Console output (weighted ratings + counted stats) ---
     ratings = w_full['ratings']; gp = stats_full['gp']; history = w_full['history']
@@ -964,7 +988,8 @@ def main():
     alldata = {
         'weighted':      build_all_list(w_full,   stats_full, elo_cups, min_cups=1),
         'weighted_pure': build_all_list(w_pure,   stats_pure, pure_cups, min_cups=1),
-        'season_2026':   build_all_list(season_w, season_stats, season_cups, min_cups=1, no_decay=True),
+        'season':        build_all_list(season_w, season_stats, season_cups, min_cups=1, no_decay=True),
+        'season_meta':   season_meta(season_cups),
         'glicko2':       build_all_list(g2_full,  g2_full, elo_cups, min_cups=1),
         'glicko2_pure':  build_all_list(g2_pure,  g2_pure, pure_cups, min_cups=1),
     }

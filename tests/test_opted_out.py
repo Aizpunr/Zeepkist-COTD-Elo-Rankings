@@ -93,7 +93,7 @@ def test_build_all_list_flags_and_keeps_the_entry(monkeypatch):
 
 # ── the built site data ──
 
-LISTS = ('weighted', 'weighted_pure', 'season_2026', 'glicko2', 'glicko2_pure',
+LISTS = ('weighted', 'weighted_pure', 'season', 'glicko2', 'glicko2_pure',
          'standard', 'standard_pure', 'trueskill', 'trueskill_pure')
 
 

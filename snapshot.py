@@ -24,7 +24,9 @@ if std_players is None:
 w_players    = data['weighted']
 std_pure     = data.get('standard_pure', [])
 w_pure       = data.get('weighted_pure', [])
-season       = data.get('season_2026', [])
+season       = data.get('season', [])
+# cups needed to show on the race table, set in elo_engine.SEASON
+SEASON_MIN_CUPS = data.get('season_meta', {}).get('min_cups', 4)
 
 # Find highest cup number across all history entries
 def max_cup(players):
@@ -46,7 +48,7 @@ def build_snap_at(players, target, no_decay=False, season_mode=False):
        1. 10+ cups, OR
        2. 1+ lifetime podium, OR
        3. 4+ cups with at least one in the last 20 events at the target cup.
-       Season mode: 4+ cups OR any podium.
+       Season mode: SEASON_MIN_CUPS cups OR any podium.
     """
     # Last 20 events at the target cup (across all players' histories)
     all_cs = sorted({h['c'] for p in players for h in (p.get('h') or p.get('history', [])) if h['c'] <= target})
@@ -71,7 +73,7 @@ def build_snap_at(players, target, no_decay=False, season_mode=False):
         cups_played = len(hist_before)
 
         if season_mode:
-            qualified = cups_played >= 4 or pods > 0
+            qualified = cups_played >= SEASON_MIN_CUPS or pods > 0
         else:
             qualified = (cups_played >= 10
                          or pods > 0

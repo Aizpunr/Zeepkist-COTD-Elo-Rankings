@@ -323,10 +323,11 @@ fetch('alldata.json').then(r => r.json()).then(data => {
 
 function initModeTabs() {
   const container = document.getElementById('statToggles');
-  const modes = [['weighted','All Time'],['season_2026','2026 Race']];
+  const raceYear = (allData && allData.season_meta && allData.season_meta.year) || '';
+  const modes = [['weighted','All Time'],['season', (raceYear + ' Race').trim()]];
   modes.forEach(([key, label], i) => {
     const btn = document.createElement('button');
-    btn.className = 'mode-tog' + (key === currentMode ? ' active' : '') + (key === 'season_2026' ? ' race-tog' : '');
+    btn.className = 'mode-tog' + (key === currentMode ? ' active' : '') + (key === 'season' ? ' race-tog' : '');
     btn.textContent = label;
     btn.dataset.mode = key;
     btn.onclick = () => {
@@ -341,7 +342,7 @@ function initModeTabs() {
       render();
     };
     container.appendChild(btn);
-    // After All Time, insert ELO column toggle, then -1 Week, before 2026 Race
+    // After All Time, insert ELO column toggle, then -1 Week, before the Race toggle
     if (i === 0) {
       const eloStat = STATS.find(s => s.key === 'elo');
       if (eloStat) {

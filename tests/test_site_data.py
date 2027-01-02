@@ -14,7 +14,7 @@ import pytest
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 EXPECTED = {
-    'alldata.json': ['weighted', 'weighted_pure', 'season_2026', 'glicko2', 'glicko2_pure',
+    'alldata.json': ['weighted', 'weighted_pure', 'season', 'season_meta', 'glicko2', 'glicko2_pure',
                      'standard', 'standard_pure', 'trueskill', 'trueskill_pure', 'cupDates'],
     'rising.json': ['current_cup', 'lookback_cup', 'lookback_3m', 'lookback_cups',
                     'min_rating', 'weighted', 'weighted_pure', 'standard', 'standard_pure'],
